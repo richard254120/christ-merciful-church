@@ -616,20 +616,38 @@ function initPlanVisitModal() {
   });
 
   if (form) {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const origBtnText = submitBtn ? submitBtn.innerHTML : 'Confirm My Visit';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Registering Visit...';
+      }
+
       const name = form.querySelector('[name="guestName"]')?.value || 'Guest';
       const branch = form.querySelector('[name="targetBranch"]')?.value || 'Muhuru Bay Kastam (HQ)';
       const phone = form.querySelector('[name="guestPhone"]')?.value || '';
       const hasKids = form.querySelector('[name="hasKids"]')?.value || '';
 
+      let saveResult = { success: true };
       if (typeof dbSaveVisitBooking === 'function') {
-        dbSaveVisitBooking({ guestName: name, guestPhone: phone, targetBranch: branch, hasKids });
+        saveResult = await dbSaveVisitBooking({ guestName: name, guestPhone: phone, targetBranch: branch, hasKids });
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = origBtnText;
+      }
+
+      if (!saveResult.success) {
+        alert("⚠️ Notice from Supabase Database:\n\n" + (saveResult.error || "Unable to save booking. Please check database permissions."));
+        return;
       }
 
       modal.classList.add('hidden');
       document.body.style.overflow = '';
-      showToast(`Welcome ${name}! Our hospitality team at ${branch} has been notified and will reserve a warm welcome for you!`);
+      showToast(`Welcome ${name}! Our hospitality team at ${branch} has received your reservation.`);
       form.reset();
     });
   }
@@ -756,16 +774,34 @@ function initPrayerModal() {
 function initForms() {
   const prayerForm = document.getElementById('prayerRequestForm');
   if (prayerForm) {
-    prayerForm.addEventListener('submit', (e) => {
+    prayerForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const submitBtn = prayerForm.querySelector('button[type="submit"]');
+      const origBtnText = submitBtn ? submitBtn.innerHTML : 'Send Prayer Request';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Submitting to Altar...';
+      }
+
       const name = prayerForm.querySelector('[name="fullName"]')?.value || 'Beloved';
       const branch = prayerForm.querySelector('[name="branch"]')?.value || 'CMC Main Church';
       const phone = prayerForm.querySelector('[name="phone"]')?.value || '';
       const prayerNeed = prayerForm.querySelector('[name="prayerNeed"]')?.value || '';
       const isConfidential = prayerForm.querySelector('#confidentialCheck')?.checked ?? true;
 
+      let saveResult = { success: true };
       if (typeof dbSavePrayerRequest === 'function') {
-        dbSavePrayerRequest({ fullName: name, phone, branch, prayerNeed, isConfidential });
+        saveResult = await dbSavePrayerRequest({ fullName: name, phone, branch, prayerNeed, isConfidential });
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = origBtnText;
+      }
+
+      if (!saveResult.success) {
+        alert("⚠️ Notice from Supabase Database:\n\n" + (saveResult.error || "Unable to save prayer request. Please check database permissions."));
+        return;
       }
 
       const modal = document.getElementById('prayerModal');
@@ -779,16 +815,34 @@ function initForms() {
 
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const origBtnText = submitBtn ? submitBtn.innerHTML : 'Send Message';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Delivering Message...';
+      }
+
       const name = contactForm.querySelector('[name="name"]')?.value || 'Friend';
       const phone = contactForm.querySelector('[name="phone"]')?.value || '';
       const email = contactForm.querySelector('[name="email"]')?.value || '';
       const subject = contactForm.querySelector('[name="subject"]')?.value || 'Inquiry';
       const message = contactForm.querySelector('[name="message"]')?.value || '';
 
+      let saveResult = { success: true };
       if (typeof dbSaveContactMessage === 'function') {
-        dbSaveContactMessage({ name, phone, email, subject, message });
+        saveResult = await dbSaveContactMessage({ name, phone, email, subject, message });
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = origBtnText;
+      }
+
+      if (!saveResult.success) {
+        alert("⚠️ Notice from Supabase Database:\n\n" + (saveResult.error || "Unable to save message."));
+        return;
       }
 
       showToast(`Thank you ${name}. We have received your inquiry and our pastoral board will respond promptly.`);
@@ -798,11 +852,11 @@ function initForms() {
 
   const newsletterForms = document.querySelectorAll('.newsletter-form');
   newsletterForms.forEach(form => {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const contactVal = form.querySelector('input[type="email"], input[type="text"]')?.value || '';
       if (contactVal && typeof dbSaveNewsletter === 'function') {
-        dbSaveNewsletter(contactVal);
+        await dbSaveNewsletter(contactVal);
       }
       showToast('Blessings! You have subscribed to CMC weekly scripture devotions.');
       form.reset();

@@ -40,8 +40,9 @@ function getSupabase() {
 async function dbSavePrayerRequest(prayerData) {
   const sb = getSupabase();
   if (!sb) {
-    console.log("ℹ️ Supabase not yet configured. To save to database, add your SUPABASE_URL & ANON KEY in assets/js/supabase-config.js");
-    return { success: true, localOnly: true };
+    const msg = "Supabase client not initialized. Check SUPABASE_URL and SUPABASE_ANON_KEY in assets/js/supabase-config.js";
+    console.error("❌ " + msg);
+    return { success: false, error: msg };
   }
 
   try {
@@ -53,12 +54,17 @@ async function dbSavePrayerRequest(prayerData) {
         branch: prayerData.branch,
         prayer_need: prayerData.prayerNeed,
         is_confidential: prayerData.isConfidential ?? true
-      }]);
+      }])
+      .select();
 
-    if (error) throw error;
+    if (error) {
+      console.error("❌ Supabase insert error (prayer_requests):", error);
+      return { success: false, error: error.message || JSON.stringify(error) };
+    }
+    console.log("✅ Prayer request successfully saved to Supabase:", data);
     return { success: true, data };
   } catch (err) {
-    console.error("Supabase Prayer Request Error:", err);
+    console.error("❌ Supabase Prayer Request Exception:", err);
     return { success: false, error: err.message };
   }
 }
@@ -67,8 +73,9 @@ async function dbSavePrayerRequest(prayerData) {
 async function dbSaveVisitBooking(bookingData) {
   const sb = getSupabase();
   if (!sb) {
-    console.log("ℹ️ Supabase not yet configured. Simulated booking locally.");
-    return { success: true, localOnly: true };
+    const msg = "Supabase client not initialized.";
+    console.error("❌ " + msg);
+    return { success: false, error: msg };
   }
 
   try {
@@ -79,12 +86,17 @@ async function dbSaveVisitBooking(bookingData) {
         guest_phone: bookingData.guestPhone,
         target_branch: bookingData.targetBranch,
         has_kids: bookingData.hasKids
-      }]);
+      }])
+      .select();
 
-    if (error) throw error;
+    if (error) {
+      console.error("❌ Supabase insert error (visit_bookings):", error);
+      return { success: false, error: error.message || JSON.stringify(error) };
+    }
+    console.log("✅ Visit booking successfully saved to Supabase:", data);
     return { success: true, data };
   } catch (err) {
-    console.error("Supabase Visit Booking Error:", err);
+    console.error("❌ Supabase Visit Booking Exception:", err);
     return { success: false, error: err.message };
   }
 }
@@ -93,8 +105,9 @@ async function dbSaveVisitBooking(bookingData) {
 async function dbSaveContactMessage(msgData) {
   const sb = getSupabase();
   if (!sb) {
-    console.log("ℹ️ Supabase not yet configured. Simulated contact submission.");
-    return { success: true, localOnly: true };
+    const msg = "Supabase client not initialized.";
+    console.error("❌ " + msg);
+    return { success: false, error: msg };
   }
 
   try {
@@ -106,12 +119,17 @@ async function dbSaveContactMessage(msgData) {
         email: msgData.email,
         subject: msgData.subject,
         message: msgData.message
-      }]);
+      }])
+      .select();
 
-    if (error) throw error;
+    if (error) {
+      console.error("❌ Supabase insert error (contact_messages):", error);
+      return { success: false, error: error.message || JSON.stringify(error) };
+    }
+    console.log("✅ Contact message successfully saved to Supabase:", data);
     return { success: true, data };
   } catch (err) {
-    console.error("Supabase Contact Message Error:", err);
+    console.error("❌ Supabase Contact Message Exception:", err);
     return { success: false, error: err.message };
   }
 }
@@ -120,19 +138,25 @@ async function dbSaveContactMessage(msgData) {
 async function dbSaveNewsletter(contactValue) {
   const sb = getSupabase();
   if (!sb) {
-    console.log("ℹ️ Supabase not yet configured. Simulated newsletter subscription.");
-    return { success: true, localOnly: true };
+    const msg = "Supabase client not initialized.";
+    console.error("❌ " + msg);
+    return { success: false, error: msg };
   }
 
   try {
     const { data, error } = await sb
       .from('newsletter_subscribers')
-      .insert([{ contact_value: contactValue }]);
+      .insert([{ contact_value: contactValue }])
+      .select();
 
-    if (error) throw error;
+    if (error) {
+      console.error("❌ Supabase insert error (newsletter):", error);
+      return { success: false, error: error.message || JSON.stringify(error) };
+    }
+    console.log("✅ Newsletter subscription successfully saved to Supabase:", data);
     return { success: true, data };
   } catch (err) {
-    console.error("Supabase Newsletter Error:", err);
+    console.error("❌ Supabase Newsletter Exception:", err);
     return { success: false, error: err.message };
   }
 }
