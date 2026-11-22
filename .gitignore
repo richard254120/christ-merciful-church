@@ -1,0 +1,13 @@
+# Logs & environment
+.env
+.env.local
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Dependencies (if Node.js is added later)
+node_modules/
+dist/
+build/

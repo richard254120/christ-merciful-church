@@ -1,0 +1,125 @@
+/**
+ * Christ Merciful Church (CMC) - Supabase Integration Client
+ * Handles real-time cloud data storage for:
+ * 1. Prayer Requests
+ * 2. Plan Your Visit VIP Bookings
+ * 3. Pastoral Contact Inquiries
+ * 4. Weekly Devotion Newsletter Subscriptions
+ */
+
+// Replace these two values with your actual keys from your Supabase Dashboard
+// (Project Settings > API > Project URL & anon/public key)
+const SUPABASE_URL = "https://YOUR_PROJECT_ID.supabase.co";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_PUBLIC_KEY";
+
+let supabaseClient = null;
+
+function getSupabase() {
+  if (supabaseClient) return supabaseClient;
+  if (window.supabase && SUPABASE_URL && !SUPABASE_URL.includes("YOUR_PROJECT_ID")) {
+    supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    return supabaseClient;
+  }
+  return null;
+}
+
+// 1. Save Prayer Request to Supabase
+async function dbSavePrayerRequest(prayerData) {
+  const sb = getSupabase();
+  if (!sb) {
+    console.log("ℹ️ Supabase not yet configured. To save to database, add your SUPABASE_URL & ANON KEY in assets/js/supabase-config.js");
+    return { success: true, localOnly: true };
+  }
+
+  try {
+    const { data, error } = await sb
+      .from('prayer_requests')
+      .insert([{
+        full_name: prayerData.fullName,
+        phone: prayerData.phone,
+        branch: prayerData.branch,
+        prayer_need: prayerData.prayerNeed,
+        is_confidential: prayerData.isConfidential ?? true
+      }]);
+
+    if (error) throw error;
+    return { success: true, data };
+  } catch (err) {
+    console.error("Supabase Prayer Request Error:", err);
+    return { success: false, error: err.message };
+  }
+}
+
+// 2. Save Plan Your Visit Booking
+async function dbSaveVisitBooking(bookingData) {
+  const sb = getSupabase();
+  if (!sb) {
+    console.log("ℹ️ Supabase not yet configured. Simulated booking locally.");
+    return { success: true, localOnly: true };
+  }
+
+  try {
+    const { data, error } = await sb
+      .from('visit_bookings')
+      .insert([{
+        guest_name: bookingData.guestName,
+        guest_phone: bookingData.guestPhone,
+        target_branch: bookingData.targetBranch,
+        has_kids: bookingData.hasKids
+      }]);
+
+    if (error) throw error;
+    return { success: true, data };
+  } catch (err) {
+    console.error("Supabase Visit Booking Error:", err);
+    return { success: false, error: err.message };
+  }
+}
+
+// 3. Save Contact Inquiry
+async function dbSaveContactMessage(msgData) {
+  const sb = getSupabase();
+  if (!sb) {
+    console.log("ℹ️ Supabase not yet configured. Simulated contact submission.");
+    return { success: true, localOnly: true };
+  }
+
+  try {
+    const { data, error } = await sb
+      .from('contact_messages')
+      .insert([{
+        name: msgData.name,
+        phone: msgData.phone,
+        email: msgData.email,
+        subject: msgData.subject,
+        message: msgData.message
+      }]);
+
+    if (error) throw error;
+    return { success: true, data };
+  } catch (err) {
+    console.error("Supabase Contact Message Error:", err);
+    return { success: false, error: err.message };
+  }
+}
+
+// 4. Save Newsletter Subscription
+async function dbSaveNewsletter(contactValue) {
+  const sb = getSupabase();
+  if (!sb) {
+    console.log("ℹ️ Supabase not yet configured. Simulated newsletter subscription.");
+    return { success: true, localOnly: true };
+  }
+
+  try {
+    const { data, error } = await sb
+      .from('newsletter_subscribers')
+      .insert([{ contact_value: contactValue }]);
+
+    if (error) throw error;
+    return { success: true, data };
+  } catch (err) {
+    console.error("Supabase Newsletter Error:", err);
+    return { success: false, error: err.message };
+  }
+}

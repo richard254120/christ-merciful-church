@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giving & Tithes | Christ Merciful Church - M-Pesa & Bank Giving</title>
+  <meta name="description" content="Support Christ Merciful Church (CMC) in Muhuru Bay Kastam (Bishop Ken Oguda Rugara), Winjo (Pastor Daniel Ochiel), and Kikongo (Pastor David Odoyo). Give tithes, offerings, leadership love offering, and building pledges.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cmcNavy: '#091426',
+            cmcBlue: '#162a45',
+            cmcGold: '#d97706',
+            cmcDark: '#050b14'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- TOP BAR -->
+  <div class="bg-cmcDark text-slate-300 text-xs py-2 px-4 sm:px-8 border-b border-amber-500/20">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-amber-400 font-bold"><i class="fas fa-church"></i> Main Church:</span>
+        <span class="text-white">Migori County, Muhuru Bay – Kastam | Bishop Ken Oguda Rugara</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <!-- Language Switcher Pill -->
+        <div class="flex items-center bg-slate-800 rounded-full p-0.5 border border-amber-500/30 text-[11px] font-bold">
+          <button class="lang-toggle-btn px-2 py-0.5 rounded-full transition" data-lang="en">EN</button>
+          <button class="lang-toggle-btn px-2 py-0.5 rounded-full transition" data-lang="sw">SW</button>
+        </div>
+        <a href="tel:+254700000000" class="hover:text-amber-400 hidden sm:inline"><i class="fas fa-phone mr-1"></i> Helpline: +254 700 000 000</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-cmcNavy text-amber-400 flex items-center justify-center text-xl shadow">
+          <i class="fas fa-cross"></i>
+        </div>
+        <div>
+          <span class="block font-heading text-lg font-bold text-cmcNavy leading-tight">CHRIST MERCIFUL CHURCH</span>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-700">Digital Giving Desk</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center space-x-7 font-medium text-sm text-slate-700">
+        <a href="index.html" class="nav-link hover:text-cmcNavy">Home</a>
+        <a href="about.html" class="nav-link hover:text-cmcNavy">About Us</a>
+        <a href="branches.html" class="nav-link hover:text-cmcNavy">Our Branches</a>
+        <a href="index.html#announcements" class="nav-link hover:text-cmcNavy text-amber-700 font-bold">Announcements</a>
+        <a href="sermons.html" class="nav-link hover:text-cmcNavy">Sermons &amp; Media</a>
+        <a href="giving.html" class="nav-link active text-emerald-700 font-bold">Giving (M-Pesa)</a>
+        <a href="contact.html" class="nav-link hover:text-cmcNavy">Contact</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <button class="open-prayer-modal text-xs font-bold px-4 py-2.5 rounded-xl border border-amber-600 text-amber-700 hover:bg-amber-50">
+          <i class="fas fa-pray mr-1"></i> Prayer Request
+        </button>
+      </div>
+
+      <button id="mobileMenuToggle" class="lg:hidden p-2 text-slate-700">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div id="mobileNavDrawer" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm">
+    <div class="fixed right-0 top-0 bottom-0 w-4/5 max-w-sm bg-white p-6 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b">
+          <div class="font-heading font-bold text-cmcNavy">CHRIST MERCIFUL CHURCH</div>
+          <button id="closeMobileNav" class="text-slate-500 text-xl"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mt-6 flex flex-col space-y-3 font-medium text-sm">
+          <a href="index.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Home</a>
+          <a href="about.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">About Us</a>
+          <a href="branches.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Our Branches</a>
+          <a href="index.html#announcements" class="px-3 py-2 rounded-lg text-amber-800 font-bold">Announcements</a>
+          <a href="sermons.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Sermons &amp; Media</a>
+          <a href="giving.html" class="px-3 py-2 rounded-lg bg-emerald-50 text-emerald-800 font-bold">Giving (M-Pesa)</a>
+          <a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-r from-emerald-950 via-cmcNavy to-cmcDark text-white py-16 sm:py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+        Biblical Stewardship
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black font-heading text-white">Give Tithes, Offerings &amp; Pledges</h1>
+      <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
+        Partnering with God’s work in Muhuru Bay – Kastam (Bishop Ken Oguda Rugara), Winjo (Pastor Daniel Ochiel), and Kikongo (Pastor David Odoyo).
+      </p>
+    </div>
+  </section>
+
+  <!-- GIVING DETAILS & CHANNELS -->
+  <section class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left: Digital Channels & Calculator -->
+        <div class="lg:col-span-7 space-y-8">
+          
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">Safaricom M-Pesa &amp; Banking</span>
+            <h2 class="text-2xl sm:text-3xl font-black font-heading text-cmcNavy mt-2">Ways to Give Digitally</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1">Convenient, secure channels via Safaricom M-Pesa Paybill &amp; Equity Bank Kenya.</p>
+          </div>
+
+          <!-- M-Pesa Interactive Giving Calculator -->
+          <div class="p-6 rounded-3xl bg-slate-50 border-2 border-emerald-500/30 shadow-md space-y-5">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-2xl shadow">
+                  <i class="fas fa-calculator"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase text-emerald-700">Dynamic Assistant</span>
+                  <h3 class="text-lg font-bold text-cmcNavy">M-Pesa Giving Generator</h3>
+                </div>
+              </div>
+              <span class="text-xs bg-emerald-100 text-emerald-800 font-bold px-3 py-1 rounded-full">
+                Paybill 247247
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Giving Category</label>
+                <select id="mpesaGivingType" class="w-full p-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:border-emerald-600 bg-white">
+                  <option value="LEADERS-LOVE">Monthly Top Leaders Love Offering</option>
+                  <option value="TITHE">Tithe (10% of Income)</option>
+                  <option value="OFFERING">Sunday Offering</option>
+                  <option value="THANKSGIVING">Thanksgiving Offering</option>
+                  <option value="BUILDING">Church Building Fund</option>
+                  <option value="CONFERENCE">December Conference Fund</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Church Branch</label>
+                <select id="mpesaBranch" class="w-full p-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:border-emerald-600 bg-white">
+                  <option value="KASTAM">Muhuru Bay Kastam (Bishop Ken Oguda Rugara)</option>
+                  <option value="WINJO">Winjo Branch (Pastor Daniel Ochiel)</option>
+                  <option value="KIKONGO">Kikongo Branch (Pastor David Odoyo)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Amount in Kenya Shillings (KES)</label>
+              <div class="flex flex-wrap gap-2 mb-2">
+                <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="500">KES 500</button>
+                <button type="button" class="amount-preset-btn active px-3 py-1.5 rounded-lg border border-emerald-600 text-xs font-bold bg-emerald-600 text-white" data-val="1000">KES 1,000</button>
+                <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="2500">KES 2,500</button>
+                <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="5000">KES 5,000</button>
+              </div>
+              <input type="number" id="mpesaAmountInput" value="1000" class="w-full p-2.5 rounded-xl border border-slate-300 text-xs font-bold text-cmcNavy focus:outline-none focus:border-emerald-600">
+            </div>
+
+            <div class="p-4 rounded-2xl bg-slate-900 text-white text-xs space-y-2">
+              <span class="font-bold text-amber-400 block border-b border-slate-800 pb-1">M-Pesa Prompt Details:</span>
+              <div id="mpesaPreviewPrompt" class="text-slate-200 font-mono leading-relaxed"></div>
+            </div>
+
+            <button id="copyMpesaPromptBtn" class="copy-btn w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-md">
+              <i class="fas fa-copy"></i> Copy M-Pesa Instructions to Clipboard
+            </button>
+          </div>
+
+          <!-- Channel 2: M-Pesa Buy Goods / Till -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-slate-900 text-white flex items-center justify-center text-xl shadow">
+                  <i class="fas fa-store"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase text-slate-500">Fast &amp; Direct</span>
+                  <h3 class="text-lg font-bold text-cmcNavy">M-Pesa Buy Goods (Till Number)</h3>
+                </div>
+              </div>
+              <button class="copy-btn text-xs px-4 py-2 rounded-xl bg-slate-800 text-white font-bold hover:bg-slate-900 transition" data-copy="9876543">
+                <i class="fas fa-copy mr-1"></i> Copy Till
+              </button>
+            </div>
+
+            <div class="p-4 bg-white rounded-2xl border border-slate-200 text-xs flex justify-between items-center">
+              <div>
+                <span class="text-slate-400 block font-semibold uppercase text-[10px]">Till Number</span>
+                <span class="font-mono font-black text-2xl text-cmcNavy tracking-wider">9876543</span>
+                <span class="text-slate-500 block mt-0.5">Account: Christ Merciful Church Offerings</span>
+              </div>
+              <i class="fas fa-qrcode text-4xl text-slate-300"></i>
+            </div>
+          </div>
+
+          <!-- Channel 3: Bank Transfer -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-blue-700 text-white flex items-center justify-center text-xl shadow">
+                <i class="fas fa-university"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase text-blue-700">Direct Deposit / Diaspora</span>
+                <h3 class="text-lg font-bold text-cmcNavy">Bank Account Transfer</h3>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 bg-white rounded-xl border border-slate-200">
+                <span class="text-slate-400 uppercase text-[10px] font-semibold block">Bank</span>
+                <span class="font-bold text-cmcNavy">Equity Bank Kenya</span>
+              </div>
+              <div class="p-3.5 bg-white rounded-xl border border-slate-200">
+                <span class="text-slate-400 uppercase text-[10px] font-semibold block">Branch</span>
+                <span class="font-bold text-cmcNavy">Migori Branch</span>
+              </div>
+              <div class="p-3.5 bg-white rounded-xl border border-slate-200">
+                <span class="text-slate-400 uppercase text-[10px] font-semibold block">Account Name</span>
+                <span class="font-bold text-cmcNavy">Christ Merciful Church</span>
+              </div>
+              <div class="p-3.5 bg-white rounded-xl border border-slate-200">
+                <span class="text-slate-400 uppercase text-[10px] font-semibold block">Account Number</span>
+                <span class="font-mono font-bold text-cmcNavy">0880 2819 00000</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Leaders Love Offering & Projects -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Monthly Love Offering Card -->
+          <div class="p-6 sm:p-7 rounded-3xl bg-amber-50/90 border-2 border-amber-400 shadow-lg space-y-4">
+            <span class="px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-500 text-slate-950">
+              <i class="fas fa-heart mr-1"></i> Monthly Spiritual Honorarium
+            </span>
+            <h3 class="text-xl font-black font-heading text-cmcNavy">Love Offering to Church Top Leaders</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Every month, we bless our spiritual leaders: <strong>Bishop Ken Oguda Rugara</strong> (Presiding Bishop), <strong>Pastor Daniel Ochiel</strong> (Winjo), and <strong>Pastor David Odoyo</strong> (Kikongo) as commanded in <em>1 Timothy 5:17</em> and <em>Galatians 6:6</em>.
+            </p>
+
+            <div class="p-3 bg-white rounded-2xl border border-amber-200 text-xs">
+              <span class="text-slate-500 block text-[10px] font-bold uppercase">M-Pesa Reference:</span>
+              <span class="font-mono font-bold text-sm text-cmcNavy">CMC-LEADERS-LOVE</span>
+            </div>
+
+            <button class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-bold transition copy-btn shadow-md" data-copy="Paybill: 247247 | Account: CMC-LEADERS-LOVE">
+              <i class="fas fa-hand-holding-heart mr-1"></i> Copy Leaders Love Offering Details
+            </button>
+          </div>
+
+          <!-- Building Fund Card -->
+          <div class="p-6 sm:p-7 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4">
+            <span class="px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-slate-900 text-white">
+              <i class="fas fa-hammer mr-1"></i> Building Fund Focus
+            </span>
+            <h3 class="text-xl font-black font-heading text-cmcNavy">Muhuru Bay HQ Sanctuary Expansion</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Erecting our central modern auditorium, children's ministry classrooms, and pastoral administrative offices.
+            </p>
+
+            <div class="space-y-1.5 text-xs">
+              <div class="flex justify-between font-bold text-slate-700">
+                <span>Phase 1 Progress:</span>
+                <span class="text-amber-700">65% Raised</span>
+              </div>
+              <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                <div class="bg-amber-500 h-full rounded-full" style="width: 65%;"></div>
+              </div>
+            </div>
+
+            <button class="w-full py-2.5 rounded-xl bg-cmcNavy text-white text-xs font-bold hover:bg-cmcBlue transition copy-btn" data-copy="247247 (Account: CMC-BUILDING-KASTAM)">
+              Give to Building Project
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRAYER MODAL -->
+  <div id="prayerModal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl relative">
+      <button id="closePrayerModal" class="absolute top-4 right-4 text-slate-400"><i class="fas fa-times"></i></button>
+      <h3 class="text-xl font-bold font-heading text-cmcNavy mb-4">Submit Prayer Request</h3>
+      <form id="prayerRequestForm" class="space-y-3 text-xs">
+        <input type="text" name="fullName" placeholder="Your Name" required class="w-full p-2.5 border rounded-xl">
+        <select name="branch" class="w-full p-2.5 border rounded-xl bg-white">
+          <option>Muhuru Bay Kastam (Bishop Ken Oguda Rugara)</option>
+          <option>Winjo Branch (Pastor Daniel Ochiel)</option>
+          <option>Kikongo Branch (Pastor David Odoyo)</option>
+        </select>
+        <textarea name="prayerNeed" rows="4" placeholder="Your Prayer Request..." required class="w-full p-2.5 border rounded-xl"></textarea>
+        <button type="submit" class="w-full py-2.5 btn-primary justify-center text-xs font-bold">Submit Request</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toastNotification"></div>
+
+  <!-- FOOTER -->
+  <footer class="bg-cmcDark text-slate-400 py-12 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <div class="flex items-center justify-center gap-2 text-white font-heading font-bold text-base">
+        <i class="fas fa-cross text-amber-400"></i> CHRIST MERCIFUL CHURCH
+      </div>
+      <p>Headquarters: Muhuru Bay – Kastam • Sub-Branches: Winjo &amp; Kikongo | Migori County, Kenya</p>
+      <div class="flex justify-center gap-6 pt-2">
+        <a href="index.html" class="hover:text-white">Home</a>
+        <a href="about.html" class="hover:text-white">About Us</a>
+        <a href="branches.html" class="hover:text-white">Branches</a>
+        <a href="sermons.html" class="hover:text-white">Sermons</a>
+        <a href="giving.html" class="hover:text-white text-emerald-400 font-bold">Giving</a>
+        <a href="contact.html" class="hover:text-white">Contact</a>
+      </div>
+      <p class="text-slate-500 pt-4">&copy; <span id="currentYear">2026</span> Christ Merciful Church. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

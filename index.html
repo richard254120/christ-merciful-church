@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christ Merciful Church | Bishop Ken Oguda Rugara - Muhuru Bay Kastam (HQ), Winjo & Kikongo</title>
+  <meta name="description" content="Official website of Christ Merciful Church (CMC). Presided by Bishop Ken Oguda Rugara (Headquarters: Muhuru Bay - Kastam), Pastor Daniel Ochiel (Winjo Branch), and Pastor David Odoyo (Kikongo Branch).">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cmcNavy: '#091426',
+            cmcBlue: '#162a45',
+            cmcGold: '#d97706',
+            cmcGoldLight: '#fef3c7',
+            cmcAmber: '#f59e0b',
+            cmcDark: '#050b14'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- TOP BAR: Live Location, Language Switcher & Central Care Desk -->
+  <div class="bg-cmcDark text-slate-300 text-xs py-2 px-4 sm:px-8 border-b border-amber-500/20">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+      <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 sm:gap-4 text-center md:text-left">
+        <span class="inline-flex items-center gap-1.5 text-amber-400 font-bold tracking-wide">
+          <i class="fas fa-church"></i> <span data-i18n="mainChurchLocation">Main Church: Migori County, Muhuru Bay – Kastam</span>
+        </span>
+        <span class="hidden lg:inline text-slate-600">|</span>
+        <span class="hidden lg:inline text-slate-300" data-i18n="subBranchesLabel">
+          Sub-Branches: Winjo (Pastor Daniel Ochiel) &amp; Kikongo (Pastor David Odoyo)
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4 sm:gap-6">
+        <!-- Language Switcher Pill -->
+        <div class="flex items-center bg-slate-800/90 rounded-full p-0.5 border border-amber-500/30 text-[11px] font-bold">
+          <button class="lang-toggle-btn px-2.5 py-1 rounded-full transition" data-lang="en">
+            🇬🇧 English
+          </button>
+          <button class="lang-toggle-btn px-2.5 py-1 rounded-full transition" data-lang="sw">
+            🇰🇪 Kiswahili
+          </button>
+        </div>
+
+        <a href="tel:+254700000000" class="hover:text-amber-400 transition hidden sm:flex items-center gap-1.5 text-[11px]">
+          <i class="fas fa-phone-alt text-amber-400"></i> +254 700 000 000
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-cmcNavy to-cmcBlue text-amber-400 flex items-center justify-center text-2xl shadow-md group-hover:scale-105 transition">
+          <i class="fas fa-cross"></i>
+        </div>
+        <div>
+          <span class="block font-heading text-lg sm:text-xl font-black tracking-tight text-cmcNavy leading-tight group-hover:text-amber-700 transition">
+            CHRIST MERCIFUL CHURCH
+          </span>
+          <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-amber-700 flex items-center gap-1">
+            <i class="fas fa-map-marker-alt text-[10px]"></i> Muhuru Bay (Kastam) • Winjo • Kikongo
+          </span>
+        </div>
+      </a>
+
+      <!-- DESKTOP NAV -->
+      <nav class="hidden lg:flex items-center space-x-6 font-medium text-sm text-slate-700">
+        <a href="index.html" class="nav-link active text-amber-700 font-semibold" data-i18n="navHome">Home</a>
+        <a href="about.html" class="nav-link hover:text-cmcNavy" data-i18n="navAbout">About Us</a>
+        <a href="branches.html" class="nav-link hover:text-cmcNavy flex items-center gap-1.5">
+          <span data-i18n="navBranches">Our Branches</span>
+          <span class="bg-amber-100 text-amber-900 text-[10px] px-2 py-0.5 rounded-full font-bold">3</span>
+        </a>
+        <a href="#announcements" class="nav-link hover:text-cmcNavy text-amber-700 font-bold" data-i18n="navAnnouncements">Announcements</a>
+        <a href="#leadership" class="nav-link hover:text-cmcNavy">Leadership</a>
+        <a href="#gallery" class="nav-link hover:text-cmcNavy" data-i18n="navGallery">Gallery</a>
+        <a href="sermons.html" class="nav-link hover:text-cmcNavy" data-i18n="navSermons">Sermons</a>
+        <a href="giving.html" class="nav-link hover:text-cmcNavy flex items-center gap-1.5 text-emerald-700 font-bold" data-i18n="navGiving">
+          <i class="fas fa-hand-holding-heart"></i> Giving (M-Pesa)
+        </a>
+        <a href="contact.html" class="nav-link hover:text-cmcNavy" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <!-- CTA BUTTONS -->
+      <div class="hidden sm:flex items-center gap-3">
+        <button class="open-plan-visit text-xs font-bold px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 transition flex items-center gap-1.5 shadow-sm">
+          <i class="fas fa-calendar-check text-amber-600"></i> <span data-i18n="planVisitBtn">Plan Your Visit</span>
+        </button>
+        <button class="open-prayer-modal text-xs font-bold px-3.5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 transition flex items-center gap-1.5 shadow-md">
+          <i class="fas fa-pray"></i> <span data-i18n="prayerRequestBtn">Prayer Request</span>
+        </button>
+      </div>
+
+      <!-- MOBILE TOGGLE -->
+      <button id="mobileMenuToggle" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Navigation">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobileNavDrawer" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm">
+    <div class="fixed right-0 top-0 bottom-0 w-5/6 max-w-sm bg-white p-6 shadow-2xl flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+          <div class="flex items-center gap-2">
+            <div class="w-10 h-10 rounded-lg bg-cmcNavy text-amber-400 flex items-center justify-center text-lg">
+              <i class="fas fa-cross"></i>
+            </div>
+            <div class="font-heading font-bold text-sm text-cmcNavy">CHRIST MERCIFUL CHURCH</div>
+          </div>
+          <button id="closeMobileNav" class="p-2 text-slate-500 hover:text-slate-900">
+            <i class="fas fa-times text-xl"></i>
+          </button>
+        </div>
+
+        <!-- Language Switcher in Mobile Drawer -->
+        <div class="my-4 p-2 bg-slate-100 rounded-xl flex items-center justify-center gap-2">
+          <span class="text-xs text-slate-500 font-semibold">Language:</span>
+          <button class="lang-toggle-btn text-xs px-3 py-1 rounded-lg transition" data-lang="en">English</button>
+          <button class="lang-toggle-btn text-xs px-3 py-1 rounded-lg transition" data-lang="sw">Kiswahili</button>
+        </div>
+
+        <div class="mt-4 flex flex-col space-y-2 font-medium">
+          <a href="index.html" class="px-3.5 py-2.5 rounded-xl bg-amber-50 text-amber-800 font-bold flex items-center gap-3">
+            <i class="fas fa-home w-5 text-amber-600"></i> <span data-i18n="navHome">Home</span>
+          </a>
+          <a href="about.html" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-slate-700 flex items-center gap-3">
+            <i class="fas fa-info-circle w-5 text-slate-400"></i> <span data-i18n="navAbout">About Us</span>
+          </a>
+          <a href="branches.html" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-slate-700 flex items-center justify-between">
+            <span class="flex items-center gap-3">
+              <i class="fas fa-church w-5 text-slate-400"></i> <span data-i18n="navBranches">Branches</span>
+            </span>
+            <span class="text-[10px] bg-amber-100 text-amber-900 font-bold px-2 py-0.5 rounded-full">Kastam • Winjo • Kikongo</span>
+          </a>
+          <a href="#announcements" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-amber-800 font-bold flex items-center gap-3">
+            <i class="fas fa-bullhorn w-5 text-amber-600"></i> <span data-i18n="navAnnouncements">Announcements</span>
+          </a>
+          <a href="#leadership" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-slate-700 flex items-center gap-3">
+            <i class="fas fa-users-cog w-5 text-slate-400"></i> Church Leaders
+          </a>
+          <a href="#gallery" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-slate-700 flex items-center gap-3">
+            <i class="fas fa-images w-5 text-slate-400"></i> <span data-i18n="navGallery">Photo Gallery</span>
+          </a>
+          <a href="sermons.html" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-slate-700 flex items-center gap-3">
+            <i class="fas fa-podcast w-5 text-slate-400"></i> <span data-i18n="navSermons">Sermons</span>
+          </a>
+          <a href="giving.html" class="px-3.5 py-2.5 rounded-xl hover:bg-emerald-50 text-emerald-800 font-bold flex items-center gap-3">
+            <i class="fas fa-mobile-alt w-5 text-emerald-600"></i> <span data-i18n="navGiving">Giving (M-Pesa)</span>
+          </a>
+          <a href="contact.html" class="px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-slate-700 flex items-center gap-3">
+            <i class="fas fa-envelope-open-text w-5 text-slate-400"></i> <span data-i18n="navContact">Contact</span>
+          </a>
+        </div>
+
+        <div class="mt-6 pt-6 border-t border-slate-200 space-y-2.5">
+          <button class="open-plan-visit w-full py-2.5 rounded-xl border border-slate-300 text-slate-800 font-bold text-xs flex items-center justify-center gap-2">
+            <i class="fas fa-calendar-check text-amber-600"></i> <span data-i18n="planVisitBtn">Plan Your Visit</span>
+          </button>
+          <button class="open-prayer-modal w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-xs flex items-center justify-center gap-2 shadow-md">
+            <i class="fas fa-pray"></i> <span data-i18n="prayerRequestBtn">Submit Prayer Request</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-slate-100 text-center text-xs text-slate-400">
+        <p>Bishop Ken Oguda Rugara • Muhuru Bay HQ</p>
+        <p class="mt-0.5 font-serif-quote italic">"His mercies are new every morning" - Lam 3:23</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-wrapper" style="background-image: url('https://images.unsplash.com/photo-1548625361-16a75f922728?q=80&w=1920&auto=format&fit=crop');">
+    <div class="hero-overlay"></div>
+    <div class="cross-watermark">✝</div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 hero-content w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-8 space-y-6 text-white text-center lg:text-left">
+          
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-wider shadow-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+            <span data-i18n="heroBadge">Sanctuary of Divine Mercy &amp; Unconditional Grace</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight font-heading">
+            CHRIST MERCIFUL <span class="text-gold-gradient">CHURCH</span>
+          </h1>
+
+          <!-- Apostolic Head Notice -->
+          <div class="p-3 bg-amber-500/20 backdrop-blur-md rounded-2xl border border-amber-400/30 inline-block text-left max-w-xl">
+            <div class="text-xs text-amber-300 font-bold uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fas fa-crown text-amber-400"></i> Presiding Bishop:
+            </div>
+            <div class="text-sm sm:text-base font-extrabold text-white">
+              BISHOP KEN OGUDA RUGARA <span class="text-xs font-normal text-slate-300">(Main Church: Muhuru Bay – Kastam)</span>
+            </div>
+            <div class="text-xs text-slate-300 mt-0.5">
+              Sub-Branches: <strong>Pastor Daniel Ochiel</strong> (Winjo) &bull; <strong>Pastor David Odoyo</strong> (Kikongo)
+            </div>
+          </div>
+
+          <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed" data-i18n="heroDesc">
+            A Bible-believing, Spirit-led family of believers rooted in God’s unfailing compassion. Presided by Bishop Ken Oguda Rugara at Muhuru Bay – Kastam (HQ), with vibrant branches in Winjo (Pastor Daniel Ochiel) and Kikongo (Pastor David Odoyo).
+          </p>
+
+          <!-- Branch Navigator Pills -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
+            <a href="#branch-hub" class="flex items-center gap-2 bg-slate-900/80 hover:bg-slate-900 border border-amber-500/50 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-200 transition shadow">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span> <strong>Main Church:</strong> Muhuru Bay – Kastam (Bishop Ken Oguda Rugara)
+            </a>
+            <a href="#branch-hub" class="flex items-center gap-2 bg-slate-900/80 hover:bg-slate-900 border border-slate-700 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-300 transition shadow">
+              <span class="w-2 h-2 rounded-full bg-blue-400"></span> <strong>Branch:</strong> Winjo (Pastor Daniel Ochiel)
+            </a>
+            <a href="#branch-hub" class="flex items-center gap-2 bg-slate-900/80 hover:bg-slate-900 border border-slate-700 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-300 transition shadow">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span> <strong>Branch:</strong> Kikongo (Pastor David Odoyo)
+            </a>
+          </div>
+
+          <!-- CTAs -->
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+            <button class="open-plan-visit btn-primary">
+              <i class="fas fa-calendar-alt"></i> <span data-i18n="planVisitBtn">Plan Your Sunday Visit</span>
+            </button>
+            <a href="#announcements" class="btn-outline">
+              <i class="fas fa-bullhorn text-amber-400"></i> December Conference (8th-13th)
+            </a>
+            <button class="open-prayer-modal text-white hover:text-amber-300 font-medium text-sm flex items-center gap-2 px-3 py-2 transition">
+              <i class="fas fa-pray text-amber-400"></i> <span data-i18n="prayerRequestBtn">Need Prayer? Click Here</span>
+            </button>
+          </div>
+
+          <!-- Scripture Tag -->
+          <div class="pt-3 border-t border-white/15 max-w-xl text-xs sm:text-sm text-slate-300 italic font-serif-quote">
+            "Through the Lord’s mercies we are not consumed, because His compassions fail not. They are new every morning; Great is Your faithfulness." — Lamentations 3:22-23
+          </div>
+        </div>
+
+        <!-- Right Hero: Next Sunday Countdown & Live Box -->
+        <div class="lg:col-span-4">
+          <div class="glass-dark rounded-3xl p-6 sm:p-7 shadow-2xl border border-amber-500/30 text-center text-white space-y-5 relative">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center mx-auto text-xl border border-amber-400/30">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            
+            <div>
+              <span id="service-status" class="inline-block px-3 py-1 bg-amber-500/20 text-amber-300 border border-amber-500/30 rounded-full text-xs font-bold tracking-wide uppercase">
+                Upcoming Sunday Celebration
+              </span>
+              <h2 class="text-xl font-bold font-heading text-white mt-2" data-i18n="heroNextService">Next Worship Service</h2>
+              <p class="text-xs text-slate-300 mt-1">Muhuru Bay Kastam (HQ), Winjo &amp; Kikongo</p>
+            </div>
+
+            <!-- COUNTDOWN TIMER -->
+            <div class="grid grid-cols-4 gap-2 pt-1">
+              <div class="countdown-box">
+                <span id="count-days" class="block text-2xl font-black text-amber-400 font-heading">00</span>
+                <span class="text-[10px] text-slate-300 uppercase tracking-wider font-semibold">Days</span>
+              </div>
+              <div class="countdown-box">
+                <span id="count-hours" class="block text-2xl font-black text-amber-400 font-heading">00</span>
+                <span class="text-[10px] text-slate-300 uppercase tracking-wider font-semibold">Hours</span>
+              </div>
+              <div class="countdown-box">
+                <span id="count-mins" class="block text-2xl font-black text-amber-400 font-heading">00</span>
+                <span class="text-[10px] text-slate-300 uppercase tracking-wider font-semibold">Mins</span>
+              </div>
+              <div class="countdown-box">
+                <span id="count-secs" class="block text-2xl font-black text-amber-400 font-heading">00</span>
+                <span class="text-[10px] text-slate-300 uppercase tracking-wider font-semibold">Secs</span>
+              </div>
+            </div>
+
+            <!-- Sunday Service Hours -->
+            <div class="bg-white/5 rounded-2xl p-3.5 border border-white/10 text-xs space-y-2 text-left">
+              <div class="flex justify-between items-center text-slate-200">
+                <span class="font-medium"><i class="fas fa-sun text-amber-400 mr-1.5"></i> <span data-i18n="heroSundaySchool">Sunday School &amp; Prayers:</span></span>
+                <span class="text-amber-300 font-bold">8:30 AM</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-200">
+                <span class="font-medium"><i class="fas fa-bible text-amber-400 mr-1.5"></i> <span data-i18n="heroMainCelebration">Main Celebration:</span></span>
+                <span class="text-amber-300 font-bold">10:00 AM - 1:00 PM</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-200 border-t border-white/10 pt-1.5">
+                <span class="font-medium"><i class="fas fa-home text-emerald-400 mr-1.5"></i> Weekday Member House Prayer:</span>
+                <span class="text-emerald-300 font-bold">1:00 PM - 5:00 PM</span>
+              </div>
+            </div>
+
+            <div>
+              <a href="giving.html" class="block w-full py-3 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold rounded-xl transition shadow-lg text-xs sm:text-sm">
+                <i class="fas fa-gift mr-1.5"></i> <span data-i18n="heroGiveBtn">Give Tithe &amp; Offering (M-Pesa)</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CHURCH ANNOUNCEMENTS SECTION (MAJOR NEW SECTION) -->
+  <section class="py-16 sm:py-24 bg-gradient-to-b from-white to-slate-100 border-b border-slate-200" id="announcements">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-100 text-amber-900 border border-amber-300" data-i18n="announcementsBadge">
+          Church Bulletin &amp; Notice Board
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading" data-i18n="announcementsTitle">
+          Latest Church Announcements
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base" data-i18n="announcementsDesc">
+          Stay updated on our bi-annual conferences, monthly leader love offerings, and weekly member home prayer fellowships.
+        </p>
+      </div>
+
+      <!-- 4 Announcement Feature Cards Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- 1. FEATURED: DECEMBER ANNUAL CONFERENCE (BIG SPOTLIGHT CARD) -->
+        <div class="lg:col-span-7 bg-gradient-to-br from-cmcNavy via-slate-900 to-cmcBlue text-white p-7 sm:p-9 rounded-3xl shadow-xl border-2 border-amber-400/40 relative overflow-hidden flex flex-col justify-between">
+          <div class="absolute -right-8 -bottom-8 text-9xl text-amber-400/10 pointer-events-none font-heading font-black">
+            DEC
+          </div>
+
+          <div class="space-y-4 relative z-10">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-amber-500 text-slate-950 shadow">
+                <i class="fas fa-fire mr-1"></i> Bi-Annual Conference (August &amp; December)
+              </span>
+              <span class="text-xs bg-slate-800 text-amber-300 font-bold px-3 py-1 rounded-full border border-amber-400/30">
+                <i class="fas fa-map-pin mr-1"></i> Muhuru Bay HQ
+              </span>
+            </div>
+
+            <h3 class="text-2xl sm:text-3xl font-black font-heading text-white leading-tight">
+              Annual Grand December Revival Conference
+            </h3>
+            
+            <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 space-y-2 text-xs sm:text-sm">
+              <div class="flex items-center gap-2 text-amber-300 font-bold">
+                <i class="fas fa-calendar-alt text-base"></i>
+                <span>Dates: Tuesday 8th December to Sunday 13th December</span>
+              </div>
+              <div class="flex items-center gap-2 text-slate-200">
+                <i class="fas fa-church text-amber-400"></i>
+                <span><strong>Venue:</strong> CMC Headquarters Sanctuary, Muhuru Bay – Kastam</span>
+              </div>
+              <div class="flex items-center gap-2 text-slate-200">
+                <i class="fas fa-user-tie text-amber-400"></i>
+                <span><strong>Host:</strong> Bishop Ken Oguda Rugara &amp; Guest Anointed Ministers</span>
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Christ Merciful Church holds its powerful conferences twice every year—in <strong>August</strong> and <strong>December</strong>. All three assemblies (Muhuru Bay Kastam HQ, Winjo Branch, and Kikongo Branch) alongside friends from across Kenya and neighboring nations gather for supernatural encounters, salvation, deliverance, and divine impartation.
+            </p>
+          </div>
+
+          <div class="pt-6 mt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-4 relative z-10">
+            <div class="flex items-center gap-2 text-xs text-amber-300 font-bold">
+              <i class="fas fa-clock"></i> Days Remaining: <span id="conf-count-days" class="text-lg font-black text-white px-2 py-0.5 bg-amber-500/30 rounded">...</span>
+            </div>
+            <button class="open-plan-visit btn-primary text-xs !py-2.5 !px-4" data-preselect-branch="Muhuru Bay Kastam (HQ)">
+              <i class="fas fa-check-circle"></i> Register to Attend Free
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Side: 3 Key Announcements -->
+        <div class="lg:col-span-5 space-y-5">
+          
+          <!-- Announcement 2: Monthly Love Offering to Church Top Leaders -->
+          <div class="p-6 rounded-3xl bg-white border border-amber-300 shadow-sm hover:shadow-md transition space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-900 uppercase tracking-wider">
+                Monthly Pastoral Honorarium
+              </span>
+              <i class="fas fa-hand-holding-heart text-amber-600"></i>
+            </div>
+            <h4 class="font-bold text-base text-cmcNavy font-heading">
+              Monthly Love Offering to Church Top Leaders
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              In biblical honor of our spiritual shepherds—<strong>Bishop Ken Oguda Rugara</strong> (Main Church HQ), <strong>Pastor Daniel Ochiel</strong> (Winjo), and <strong>Pastor David Odoyo</strong> (Kikongo)—the church conducts a dedicated <strong>Monthly Love Offering</strong>. Members can give via M-Pesa using Ref: <strong>CMC-LEADERS-LOVE</strong>.
+            </p>
+            <div class="pt-1 flex items-center justify-between text-xs">
+              <a href="giving.html" class="text-amber-700 font-bold hover:underline flex items-center gap-1">
+                Give Leaders Love Offering <i class="fas fa-arrow-right"></i>
+              </a>
+              <span class="text-slate-400 font-mono text-[11px]">1 Tim 5:17</span>
+            </div>
+          </div>
+
+          <!-- Announcement 3: Weekday Home Fellowship Prayers (1pm - 5pm) -->
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-900 uppercase tracking-wider">
+                Weekly Home Fellowship
+              </span>
+              <i class="fas fa-home text-emerald-600"></i>
+            </div>
+            <h4 class="font-bold text-base text-cmcNavy font-heading">
+              Weekday Member House Prayers (1:00 PM – 5:00 PM)
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              The church holds powerful <strong>house prayers once every week from 1:00 PM to 5:00 PM</strong> rotating in church members' houses across Muhuru Bay, Winjo, and Kikongo. Bring sick family members, business needs, and prayer requests.
+            </p>
+            <div class="pt-1 flex items-center justify-between text-xs">
+              <span class="text-emerald-700 font-bold"><i class="fas fa-clock mr-1"></i> Weekly: 1:00 PM - 5:00 PM</span>
+              <a href="contact.html" class="text-slate-500 hover:text-cmcNavy">Host a prayer &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Announcement 4: Youth Services & Revival -->
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 text-blue-900 uppercase tracking-wider">
+                Youth Ministry
+              </span>
+              <i class="fas fa-fire text-blue-600"></i>
+            </div>
+            <h4 class="font-bold text-base text-cmcNavy font-heading">
+              Youth Alive Services &amp; Mentorship
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Every Saturday and Sunday afternoon, our youth gather for passionate music ministrations, biblical life coaching, exams intercession, and community sports evangelism.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE BRANCH EXPLORER HUB (WITH REAL PASTORS & HOME PRAYER) -->
+  <section class="py-16 sm:py-24 bg-white relative border-b border-slate-200" id="branch-hub">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-100 text-amber-900 border border-amber-300" data-i18n="branchHubBadge">
+          Interactive Sanctuary Explorer
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading" data-i18n="branchHubTitle">
+          Our Three Church Sanctuaries
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base" data-i18n="branchHubDesc">
+          Select a branch below to view resident pastors, schedules, directions, and direct contacts.
+        </p>
+      </div>
+
+      <!-- Tab Buttons Switcher -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
+        <button class="branch-hub-btn active px-5 py-3 rounded-full text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-md flex items-center gap-2 border border-slate-900 transition" data-branch="kastam">
+          <span class="branch-dot w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+          🏛️ Muhuru Bay – Kastam (Bishop Ken Oguda Rugara)
+        </button>
+        <button class="branch-hub-btn px-5 py-3 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 flex items-center gap-2 transition" data-branch="winjo">
+          <span class="branch-dot w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+          🌿 Winjo Branch (Pastor Daniel Ochiel)
+        </button>
+        <button class="branch-hub-btn px-5 py-3 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 flex items-center gap-2 transition" data-branch="kikongo">
+          <span class="branch-dot w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+          🕊️ Kikongo Branch (Pastor David Odoyo)
+        </button>
+      </div>
+
+      <!-- Dynamic Hub Display Card -->
+      <div class="bg-slate-50 rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden p-6 sm:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Left: Image & Badge -->
+          <div class="lg:col-span-5 relative">
+            <div class="rounded-3xl overflow-hidden shadow-lg border-2 border-white relative h-72 sm:h-96">
+              <img id="hubBranchImage" src="https://images.unsplash.com/photo-1438032005730-c779502df39b?q=80&w=900&auto=format&fit=crop" alt="Sanctuary" class="w-full h-full object-cover transition-opacity duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+              
+              <div class="absolute top-4 left-4">
+                <span id="hubBranchBadge" class="bg-amber-500 text-slate-950 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider shadow">
+                  Headquarters &amp; Apostolic Seat
+                </span>
+              </div>
+
+              <div class="absolute bottom-4 left-4 right-4 text-white">
+                <span id="hubBranchStats" class="text-xs bg-slate-900/80 px-3 py-1 rounded-xl border border-white/20 text-amber-300 font-semibold inline-block">
+                  500+ Seating • Bi-Annual Conference Center (August &amp; Dec)
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Details & Schedule -->
+          <div class="lg:col-span-7 space-y-5">
+            <div>
+              <span class="text-xs font-bold text-amber-700 uppercase tracking-widest">Migori County, Kenya</span>
+              <h3 id="hubBranchTitle" class="text-2xl sm:text-3xl font-black font-heading text-cmcNavy mt-1">
+                Muhuru Bay – Kastam (Main Church HQ)
+              </h3>
+              <p id="hubBranchLocation" class="text-xs sm:text-sm text-slate-600 flex items-center gap-1.5 mt-1.5">
+                <i class="fas fa-map-pin text-amber-600"></i> Kastam Area, Muhuru Bay, Nyatike Sub-County, Migori County
+              </p>
+            </div>
+
+            <!-- Pastoral Leader Spotlight Card -->
+            <div class="p-4 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-300 flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-cmcNavy text-amber-400 flex items-center justify-center text-2xl font-black flex-shrink-0 shadow">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800" id="hubBranchPastorRole">Presiding Bishop &amp; Apostolic Overseer</span>
+                <h4 id="hubBranchPastor" class="text-lg font-black font-heading text-cmcNavy">BISHOP KEN OGUDA RUGARA</h4>
+                <p class="text-xs text-slate-600">In charge of spiritual oversight &amp; pastoral administration</p>
+              </div>
+            </div>
+
+            <!-- Weekly Schedule Container -->
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 space-y-2 text-xs">
+              <h4 class="font-bold text-cmcNavy text-xs uppercase tracking-wider border-b pb-2 flex justify-between items-center">
+                <span>Weekly Services &amp; House Prayers</span>
+                <span class="text-amber-700"><i class="fas fa-clock mr-1"></i> EAT (UTC+3)</span>
+              </h4>
+
+              <div class="flex items-start justify-between py-1 border-b border-slate-100">
+                <span class="font-bold text-slate-800 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Sunday Celebration:
+                </span>
+                <span id="hubBranchSunday" class="text-right text-slate-600 font-medium">8:30 AM – 1:00 PM (Intercession, Sunday School &amp; Main Celebration)</span>
+              </div>
+
+              <div class="flex items-start justify-between py-1 border-b border-slate-100">
+                <span class="font-bold text-slate-800 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-blue-500"></span> Midweek Fellowship:
+                </span>
+                <span id="hubBranchMidweek" class="text-right text-slate-600 font-medium">Wednesday 4:00 PM – 6:00 PM (Expository Bible Study)</span>
+              </div>
+
+              <!-- Weekday Member House Prayer (User requirement) -->
+              <div class="flex items-start justify-between py-1 border-b border-slate-100 bg-amber-50/60 p-1.5 rounded-lg">
+                <span class="font-bold text-amber-900 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span> Member House Prayer:
+                </span>
+                <span id="hubBranchHomePrayer" class="text-right text-amber-900 font-bold">Weekday 1:00 PM – 5:00 PM (In a member's house)</span>
+              </div>
+
+              <!-- Youth Service -->
+              <div class="flex items-start justify-between py-1 border-b border-slate-100">
+                <span class="font-bold text-slate-800 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-purple-500"></span> Youth Service:
+                </span>
+                <span id="hubBranchYouthService" class="text-right text-slate-600 font-medium">Sunday Youth Generation: 2:00 PM – 4:30 PM</span>
+              </div>
+
+              <div class="flex items-start justify-between py-1">
+                <span class="font-bold text-slate-800 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-red-500"></span> Revival Night / Kesha:
+                </span>
+                <span id="hubBranchKesha" class="text-right text-slate-600 font-medium">Friday 9:00 PM – 5:00 AM (Overnight Revival Vigil)</span>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button id="hubPlanVisitBtn" class="open-plan-visit btn-primary text-xs" data-preselect-branch="Muhuru Bay Kastam (HQ)">
+                <i class="fas fa-calendar-check"></i> Plan a Visit to this Branch
+              </button>
+              <a id="hubBranchPhoneLink" href="tel:+254700111222" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-white transition flex items-center gap-1.5 shadow-sm">
+                <i class="fas fa-phone-alt text-amber-600"></i> <span id="hubBranchPhone">+254 700 111 222</span>
+              </a>
+              <a href="branches.html" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition flex items-center gap-1">
+                Full Branch Directory <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CHURCH LEADERSHIP BOARD SECTION (USER REQUIREMENT WITH ROLES) -->
+  <section class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200" id="leadership">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-100 text-amber-900 border border-amber-300" data-i18n="leadershipBadge">
+          Spiritual Shepherds &amp; Church Council
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading" data-i18n="leadershipTitle">
+          Our Church Leadership
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base" data-i18n="leadershipDesc">
+          Meet our presiding Bishop, resident branch pastors, and the dedicated church council serving God's flock.
+        </p>
+      </div>
+
+      <!-- Top 3 Pastoral Ministers Tier -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        
+        <!-- 1. Presiding Bishop -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-lg border-2 border-amber-400 relative flex flex-col justify-between">
+          <div class="space-y-4">
+            <!-- Blank Placeholder for Leader Portrait -->
+            <div class="relative h-56 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200 border-2 border-dashed border-amber-300 flex flex-col items-center justify-center text-center p-4">
+              <div class="w-16 h-16 rounded-full bg-amber-500/20 text-amber-700 flex items-center justify-center text-2xl font-bold mb-2 shadow-inner">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <span class="text-xs font-bold text-slate-600">Official Portrait</span>
+              <span class="text-[10px] text-slate-400">Photo to be uploaded</span>
+              <span class="absolute top-3 left-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider shadow">
+                Presiding Bishop
+              </span>
+            </div>
+            <div>
+              <span class="text-xs font-bold text-amber-700 uppercase tracking-wider">Headquarters: Muhuru Bay – Kastam</span>
+              <h3 class="text-xl font-black font-heading text-cmcNavy mt-1">BISHOP KEN OGUDA RUGARA</h3>
+              <p class="text-xs text-slate-500 font-medium">Presiding Bishop &amp; Apostolic Overseer of CMC</p>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Shepherding Christ Merciful Church with a vision of apostolic revival, mercy evangelism, and church planting across the Lake Victoria basin.
+              </p>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
+            <span class="text-amber-800"><i class="fas fa-crown text-amber-500 mr-1"></i> Main Church</span>
+            <a href="tel:+254700111222" class="text-slate-500 hover:text-cmcNavy"><i class="fas fa-phone mr-1"></i> Line</a>
+          </div>
+        </div>
+
+        <!-- 2. Pastor Daniel Ochiel (Winjo) -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-md border border-slate-200 relative flex flex-col justify-between">
+          <div class="space-y-4">
+            <!-- Blank Placeholder for Leader Portrait -->
+            <div class="relative h-56 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200 border-2 border-dashed border-blue-300 flex flex-col items-center justify-center text-center p-4">
+              <div class="w-16 h-16 rounded-full bg-blue-500/20 text-blue-700 flex items-center justify-center text-2xl font-bold mb-2 shadow-inner">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <span class="text-xs font-bold text-slate-600">Official Portrait</span>
+              <span class="text-[10px] text-slate-400">Photo to be uploaded</span>
+              <span class="absolute top-3 left-3 bg-blue-600 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow">
+                Resident Pastor
+              </span>
+            </div>
+            <div>
+              <span class="text-xs font-bold text-blue-700 uppercase tracking-wider">Christ Merciful Church: Winjo Branch</span>
+              <h3 class="text-xl font-black font-heading text-cmcNavy mt-1">PASTOR DANIEL OCHIEL</h3>
+              <p class="text-xs text-slate-500 font-medium">Resident Branch Pastor – Winjo</p>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Leading the Winjo congregation in passionate prayer, youth discipleship, and community cottage fellowships.
+              </p>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
+            <span class="text-blue-800"><i class="fas fa-church text-blue-500 mr-1"></i> Winjo Branch</span>
+            <a href="tel:+254700333444" class="text-slate-500 hover:text-cmcNavy"><i class="fas fa-phone mr-1"></i> Line</a>
+          </div>
+        </div>
+
+        <!-- 3. Pastor David Odoyo (Kikongo) -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-md border border-slate-200 relative flex flex-col justify-between">
+          <div class="space-y-4">
+            <!-- Blank Placeholder for Leader Portrait -->
+            <div class="relative h-56 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-100 to-slate-200 border-2 border-dashed border-amber-300 flex flex-col items-center justify-center text-center p-4">
+              <div class="w-16 h-16 rounded-full bg-amber-500/20 text-amber-700 flex items-center justify-center text-2xl font-bold mb-2 shadow-inner">
+                <i class="fas fa-user-tie"></i>
+              </div>
+              <span class="text-xs font-bold text-slate-600">Official Portrait</span>
+              <span class="text-[10px] text-slate-400">Photo to be uploaded</span>
+              <span class="absolute top-3 left-3 bg-amber-600 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow">
+                Resident Pastor
+              </span>
+            </div>
+            <div>
+              <span class="text-xs font-bold text-amber-700 uppercase tracking-wider">Christ Merciful Church: Kikongo Branch</span>
+              <h3 class="text-xl font-black font-heading text-cmcNavy mt-1">PASTOR DAVID ODOYO</h3>
+              <p class="text-xs text-slate-500 font-medium">Resident Branch Pastor – Kikongo</p>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Pioneering spiritual healing, family restorations, vibrant choir ministrations, and village outreaches in Kikongo.
+              </p>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
+            <span class="text-amber-800"><i class="fas fa-church text-amber-500 mr-1"></i> Kikongo Branch</span>
+            <a href="tel:+254700555666" class="text-slate-500 hover:text-cmcNavy"><i class="fas fa-phone mr-1"></i> Line</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Church Council & Departmental Leaders (Editable Mock Data) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-200 pb-4 gap-2">
+          <div>
+            <h4 class="font-bold text-lg text-cmcNavy font-heading">Church Leadership Council &amp; Ministry Directors</h4>
+            <p class="text-xs text-slate-500">Appointed deacons, elders, and directors coordinating central ministries.</p>
+          </div>
+          <span class="text-xs font-semibold bg-slate-100 text-slate-600 px-3 py-1 rounded-full self-start">
+            Council Structure
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          
+          <!-- Role 1 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-amber-700 block">General Secretariat</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Rev. Stephen Otieno</h5>
+            <p class="text-slate-500">Secretary General &amp; Administration</p>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-emerald-700 block">Finance &amp; Treasury</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Elder Paul M. Onyango</h5>
+            <p class="text-slate-500">Treasurer &amp; Stewardship Board</p>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-purple-700 block">Prayer &amp; Intercession</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Pastor Grace A. Rugara</h5>
+            <p class="text-slate-500">Head of Intercessory Department</p>
+          </div>
+
+          <!-- Role 4 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-blue-700 block">Men's Fellowship</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Elder Joshua A. Ouma</h5>
+            <p class="text-slate-500">Director, Men of Valor</p>
+          </div>
+
+          <!-- Role 5 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-pink-700 block">Women's Fellowship</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Deaconess Mary Atieno</h5>
+            <p class="text-slate-500">Director, Daughters of Grace</p>
+          </div>
+
+          <!-- Role 6 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-amber-700 block">Youth Ministry</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Bro. Brian Odhiambo</h5>
+            <p class="text-slate-500">President, Mercy Youth Generation</p>
+          </div>
+
+          <!-- Role 7 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-emerald-700 block">Children Sunday School</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Sis. Dorcas Awuor</h5>
+            <p class="text-slate-500">Superintendent, Children's Ministry</p>
+          </div>
+
+          <!-- Role 8 -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 transition space-y-1.5">
+            <span class="text-[10px] font-bold uppercase text-indigo-700 block">Music &amp; Worship</span>
+            <h5 class="font-bold text-sm text-cmcNavy">Bro. Caleb Omondi</h5>
+            <p class="text-slate-500">Choir &amp; Worship Team Director</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CHURCH PHOTO & MEDIA GALLERY (NEW REQUIRED SECTION) -->
+  <section class="py-16 sm:py-24 bg-white border-b border-slate-200" id="gallery">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-100 text-amber-900 border border-amber-300" data-i18n="galleryBadge">
+          Visual Testimony
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading" data-i18n="galleryTitle">
+          Church Photo Gallery
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base" data-i18n="galleryDesc">
+          Moments of worship, baptisms, conferences, and community mercy across Muhuru Bay Kastam, Winjo, and Kikongo.
+        </p>
+      </div>
+
+      <!-- Gallery Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 mb-10 text-xs">
+        <button class="gallery-filter-btn px-4 py-2 rounded-full font-bold bg-cmcNavy text-white border border-cmcNavy transition" data-filter="all">
+          All Photos
+        </button>
+        <button class="gallery-filter-btn px-4 py-2 rounded-full font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 transition" data-filter="hq">
+          Muhuru Bay (HQ)
+        </button>
+        <button class="gallery-filter-btn px-4 py-2 rounded-full font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 transition" data-filter="winjo">
+          Winjo Branch
+        </button>
+        <button class="gallery-filter-btn px-4 py-2 rounded-full font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 transition" data-filter="kikongo">
+          Kikongo Branch
+        </button>
+        <button class="gallery-filter-btn px-4 py-2 rounded-full font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 transition" data-filter="youth">
+          Youth &amp; Choir
+        </button>
+        <button class="gallery-filter-btn px-4 py-2 rounded-full font-bold bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 transition" data-filter="conference">
+          Annual Conferences
+        </button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Photo 1: HQ Sanctuary -->
+        <div class="gallery-item group relative h-64 rounded-3xl overflow-hidden shadow-md cursor-pointer border border-slate-200" data-category="hq conference" data-caption="Sunday Worship at Muhuru Bay Kastam Sanctuary with Bishop Ken Oguda Rugara">
+          <img src="https://images.unsplash.com/photo-1438032005730-c779502df39b?q=80&w=800&auto=format&fit=crop" alt="Muhuru Bay Kastam Sanctuary" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-slate-900/80 px-2 py-0.5 rounded">Muhuru Bay HQ</span>
+            <h4 class="font-bold text-sm mt-1">Main Sanctuary Worship Service</h4>
+          </div>
+        </div>
+
+        <!-- Photo 2: Winjo Branch Fellowship -->
+        <div class="gallery-item group relative h-64 rounded-3xl overflow-hidden shadow-md cursor-pointer border border-slate-200" data-category="winjo" data-caption="Joyful gathering at Christ Merciful Church Winjo Branch headed by Pastor Daniel Ochiel">
+          <img src="https://images.unsplash.com/photo-1543807535-eceef0bc6599?q=80&w=800&auto=format&fit=crop" alt="Winjo Fellowship" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-blue-400 bg-slate-900/80 px-2 py-0.5 rounded">Winjo Branch</span>
+            <h4 class="font-bold text-sm mt-1">Winjo Sunday School &amp; Family Day</h4>
+          </div>
+        </div>
+
+        <!-- Photo 3: Kikongo Branch -->
+        <div class="gallery-item group relative h-64 rounded-3xl overflow-hidden shadow-md cursor-pointer border border-slate-200" data-category="kikongo" data-caption="Praise and prayer vigil at Kikongo Branch with Pastor David Odoyo">
+          <img src="https://images.unsplash.com/photo-1519491050282-cf00c82424b4?q=80&w=800&auto=format&fit=crop" alt="Kikongo Fellowship" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-slate-900/80 px-2 py-0.5 rounded">Kikongo Branch</span>
+            <h4 class="font-bold text-sm mt-1">Kikongo Community Revival Night</h4>
+          </div>
+        </div>
+
+        <!-- Photo 4: Youth Service & Concert -->
+        <div class="gallery-item group relative h-64 rounded-3xl overflow-hidden shadow-md cursor-pointer border border-slate-200" data-category="youth" data-caption="Youth on Fire Generation music concert across Migori County">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop" alt="Youth Worship" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-purple-400 bg-slate-900/80 px-2 py-0.5 rounded">Youth Ministry</span>
+            <h4 class="font-bold text-sm mt-1">Mercy Youth Praise Session</h4>
+          </div>
+        </div>
+
+        <!-- Photo 5: Annual Conference -->
+        <div class="gallery-item group relative h-64 rounded-3xl overflow-hidden shadow-md cursor-pointer border border-slate-200" data-category="conference hq" data-caption="Believers gathered at the Annual Grand Conference at Kastam HQ">
+          <img src="https://images.unsplash.com/photo-1510590337019-5ef8d3d32116?q=80&w=800&auto=format&fit=crop" alt="Annual Conference" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-slate-900/80 px-2 py-0.5 rounded">Conference</span>
+            <h4 class="font-bold text-sm mt-1">December Revival at Headquarters</h4>
+          </div>
+        </div>
+
+        <!-- Photo 6: Lake Victoria Baptisms & Outreach -->
+        <div class="gallery-item group relative h-64 rounded-3xl overflow-hidden shadow-md cursor-pointer border border-slate-200" data-category="hq winjo kikongo" data-caption="Water baptism and community outreach on the shores of Muhuru Bay, Lake Victoria">
+          <img src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=800&auto=format&fit=crop" alt="Lake Victoria Outreach" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-90 transition"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 bg-slate-900/80 px-2 py-0.5 rounded">Lake Outreach</span>
+            <h4 class="font-bold text-sm mt-1">Water Baptism &amp; Compassion Mission</h4>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL FOR GALLERY -->
+  <div id="galleryLightbox" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex flex-col items-center justify-center p-4">
+    <button id="closeLightbox" class="absolute top-6 right-6 text-white text-3xl hover:text-amber-400 transition">
+      <i class="fas fa-times"></i>
+    </button>
+    <div class="max-w-4xl max-h-[80vh] overflow-hidden rounded-3xl border border-white/20 shadow-2xl">
+      <img id="lightboxImage" src="" alt="Enlarged Church Photo" class="w-full h-full object-contain max-h-[75vh]">
+    </div>
+    <p id="lightboxCaption" class="text-white text-sm mt-4 text-center font-medium max-w-xl"></p>
+  </div>
+
+  <!-- INTERACTIVE AUDIO SERMON PLAYER SECTION -->
+  <section class="py-16 sm:py-24 bg-white" id="sermons">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-100 text-amber-900 border border-amber-300">
+            Spiritual Nourishment
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading mt-2">
+            Latest Sermons &amp; Expositions
+          </h2>
+          <p class="text-slate-600 text-sm mt-1 max-w-xl">
+            Stream inspiring messages delivered by Bishop Ken Oguda Rugara and our resident pastors.
+          </p>
+        </div>
+
+        <a href="sermons.html" class="inline-flex items-center gap-2 font-bold text-amber-700 hover:text-amber-800 text-sm">
+          Browse Complete Sermon Library <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- EMBEDDED REAL AUDIO SERMON PLAYER -->
+      <div id="sermon-player-box" class="sermon-player-container p-6 sm:p-8 text-white mb-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          
+          <div class="lg:col-span-5 space-y-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded text-[10px] font-bold bg-amber-400 text-slate-950 uppercase tracking-wide">
+                Featured Message
+              </span>
+              <span class="inline-flex items-center ml-2" title="Sound Equalizer">
+                <span class="equalizer-bar"></span>
+                <span class="equalizer-bar"></span>
+                <span class="equalizer-bar"></span>
+                <span class="equalizer-bar"></span>
+                <span class="equalizer-bar"></span>
+              </span>
+            </div>
+            <h3 id="playerSermonTitle" class="text-xl sm:text-2xl font-bold font-heading text-white">
+              Walking in Divine Mercy &amp; Unstoppable Grace
+            </h3>
+            <p id="playerSermonSpeaker" class="text-xs text-amber-300">
+              <i class="fas fa-user-tie mr-1"></i> Bishop Ken Oguda Rugara • Muhuru Bay Kastam HQ
+            </p>
+            <p class="text-xs text-slate-300">
+              Scripture: Lamentations 3:22-25 | Series: Overcoming Life by Grace
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex items-center gap-4">
+              <button id="playerPlayBtn" class="w-14 h-14 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 flex items-center justify-center text-xl shadow-lg transition flex-shrink-0" title="Play / Pause Audio Stream">
+                <i id="playerPlayIcon" class="fas fa-play ml-0.5"></i>
+              </button>
+
+              <div class="w-full space-y-1.5">
+                <div class="w-full bg-slate-700/80 rounded-full h-2.5 overflow-hidden cursor-pointer">
+                  <div id="playerProgressBar" class="bg-gradient-to-r from-amber-400 to-amber-500 h-full rounded-full transition-all duration-200" style="width: 14%;"></div>
+                </div>
+                <div class="flex justify-between text-[11px] text-slate-400 font-mono">
+                  <span id="playerCurrentTime">5:44</span>
+                  <span id="playerDurationTime">41:00</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 text-slate-300 text-sm">
+                <button class="hover:text-amber-400" title="Download Sermon Notes" onclick="alert('Downloading sermon study notes for: Walking in Divine Mercy (PDF)')">
+                  <i class="fas fa-file-pdf"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between text-xs text-slate-300 pt-1 border-t border-slate-700/60">
+              <span><i class="fas fa-broadcast-tower text-amber-400 mr-1.5"></i> Recorded Live at Muhuru Bay Kastam Sanctuary</span>
+              <span class="text-amber-400 font-semibold">Click any sermon below to load &amp; play</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Sermon Cards Row -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Sermon 1 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 hover:border-amber-400 hover:shadow-lg transition sermon-card-play cursor-pointer group"
+             data-title="The Power of Prevailing Prayer" 
+             data-speaker="Bishop Ken Oguda Rugara - Muhuru Bay Kastam HQ">
+          <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+            <span><i class="fas fa-calendar-alt text-amber-600 mr-1"></i> Sunday Message</span>
+            <span class="text-amber-700 font-bold">38 Mins</span>
+          </div>
+          <h4 class="font-bold text-base text-cmcNavy group-hover:text-amber-700 transition font-heading">
+            The Power of Prevailing Prayer
+          </h4>
+          <p class="text-xs text-slate-500 mt-1 line-clamp-2">
+            Bishop Ken Oguda Rugara teaches how steadfast prayer unlocks heavenly doors and breaks every spiritual stronghold in our families.
+          </p>
+          <div class="mt-4 flex items-center justify-between text-xs font-semibold text-cmcNavy pt-3 border-t border-slate-200">
+            <span class="flex items-center gap-1.5 text-amber-700">
+              <i class="fas fa-play-circle text-base"></i> Play Message
+            </span>
+            <span class="text-slate-400 text-[11px]">Bishop Ken Oguda Rugara</span>
+          </div>
+        </div>
+
+        <!-- Sermon 2 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 hover:border-amber-400 hover:shadow-lg transition sermon-card-play cursor-pointer group"
+             data-title="Grace for the Next Season" 
+             data-speaker="Pastor Daniel Ochiel - Winjo Branch">
+          <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+            <span><i class="fas fa-calendar-alt text-blue-600 mr-1"></i> Winjo Revival</span>
+            <span class="text-amber-700 font-bold">44 Mins</span>
+          </div>
+          <h4 class="font-bold text-base text-cmcNavy group-hover:text-amber-700 transition font-heading">
+            Grace for the Next Season
+          </h4>
+          <p class="text-xs text-slate-500 mt-1 line-clamp-2">
+            Pastor Daniel Ochiel shares on how the supernatural mercy of Jesus begins right where human strength ends.
+          </p>
+          <div class="mt-4 flex items-center justify-between text-xs font-semibold text-cmcNavy pt-3 border-t border-slate-200">
+            <span class="flex items-center gap-1.5 text-amber-700">
+              <i class="fas fa-play-circle text-base"></i> Play Message
+            </span>
+            <span class="text-slate-400 text-[11px]">Pastor Daniel Ochiel</span>
+          </div>
+        </div>
+
+        <!-- Sermon 3 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 hover:border-amber-400 hover:shadow-lg transition sermon-card-play cursor-pointer group"
+             data-title="Building an Unshakeable Foundation" 
+             data-speaker="Pastor David Odoyo - Kikongo Branch">
+          <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+            <span><i class="fas fa-calendar-alt text-amber-600 mr-1"></i> Kikongo Fellowship</span>
+            <span class="text-amber-700 font-bold">35 Mins</span>
+          </div>
+          <h4 class="font-bold text-base text-cmcNavy group-hover:text-amber-700 transition font-heading">
+            Building an Unshakeable Foundation
+          </h4>
+          <p class="text-xs text-slate-500 mt-1 line-clamp-2">
+            Pastor David Odoyo anchors our young generation, marriage, and personal walk on the unalterable Word of God.
+          </p>
+          <div class="mt-4 flex items-center justify-between text-xs font-semibold text-cmcNavy pt-3 border-t border-slate-200">
+            <span class="flex items-center gap-1.5 text-amber-700">
+              <i class="fas fa-play-circle text-base"></i> Play Message
+            </span>
+            <span class="text-slate-400 text-[11px]">Pastor David Odoyo</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KENYA M-PESA GIVING CALCULATOR & LEADERSHIP LOVE OFFERING -->
+  <section class="py-16 sm:py-24 bg-gradient-to-b from-slate-100 to-amber-50/40" id="giving">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Why Give & Scripture -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-emerald-100 text-emerald-900 border border-emerald-300" data-i18n="givingBadge">
+            Biblical Stewardship &amp; Giving
+          </span>
+          
+          <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading leading-tight" data-i18n="givingTitle">
+            Honoring God with Our Resources
+          </h2>
+
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed" data-i18n="givingDesc">
+            Your generous giving enables the Gospel to advance throughout Muhuru Bay, Winjo, and Kikongo. Give your Tithe, Sunday Offering, Sanctuary Building pledges, or your <strong>Monthly Love Offering to Church Top Leaders</strong>.
+          </p>
+
+          <blockquote class="p-4 rounded-2xl bg-white border-l-4 border-amber-600 shadow-sm text-xs sm:text-sm text-slate-700 italic font-serif-quote">
+            "Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and doctrine." — 1 Timothy 5:17
+          </blockquote>
+
+          <div class="space-y-2.5 text-xs sm:text-sm text-slate-600">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-emerald-600"></i>
+              <span>Monthly Love Offering to Bishop Ken Oguda Rugara &amp; branch pastors.</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-emerald-600"></i>
+              <span>Support for the Grand December Conference &amp; August revival.</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-emerald-600"></i>
+              <span>Direct support for church sanctuary expansion in Kastam, Winjo &amp; Kikongo.</span>
+            </div>
+          </div>
+
+          <a href="giving.html" class="inline-flex items-center gap-2 text-sm font-bold text-amber-700 hover:text-amber-800">
+            Read Complete Giving Guide &amp; Projects <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Right: Interactive M-Pesa Giving Calculator -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+            
+            <div class="bg-emerald-700 text-white p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-2xl bg-white text-emerald-700 flex items-center justify-center text-3xl font-black shadow">
+                  <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-emerald-200">Safaricom M-Pesa Digital Giving</span>
+                  <h3 class="text-xl sm:text-2xl font-bold font-heading text-white">Interactive Giving Simulator</h3>
+                </div>
+              </div>
+              <span class="text-xs bg-emerald-800 px-3 py-1 rounded-full font-bold self-start sm:self-center">
+                Instant • Verified
+              </span>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-5">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Select Giving Type</label>
+                  <select id="mpesaGivingType" class="w-full p-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:border-emerald-600 bg-white">
+                    <option value="LEADERS-LOVE">Monthly Top Leaders Love Offering</option>
+                    <option value="TITHE">Tithe (10% Malachi 3)</option>
+                    <option value="OFFERING">Sunday Offering</option>
+                    <option value="THANKSGIVING">Thanksgiving Offering</option>
+                    <option value="BUILDING">Sanctuary Building Fund</option>
+                    <option value="CONFERENCE">December Conference Fund</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Select Church Branch</label>
+                  <select id="mpesaBranch" class="w-full p-2.5 rounded-xl border border-slate-300 text-xs font-semibold focus:outline-none focus:border-emerald-600 bg-white">
+                    <option value="KASTAM">Muhuru Bay Kastam (HQ)</option>
+                    <option value="WINJO">Winjo Branch</option>
+                    <option value="KIKONGO">Kikongo Branch</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">Enter or Select Amount (KES)</label>
+                <div class="flex flex-wrap gap-2 mb-2">
+                  <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="500">KES 500</button>
+                  <button type="button" class="amount-preset-btn active px-3 py-1.5 rounded-lg border border-emerald-600 text-xs font-bold bg-emerald-600 text-white" data-val="1000">KES 1,000</button>
+                  <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="2500">KES 2,500</button>
+                  <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="5000">KES 5,000</button>
+                  <button type="button" class="amount-preset-btn px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold bg-white text-slate-700" data-val="10000">KES 10,000</button>
+                </div>
+                <input type="number" id="mpesaAmountInput" value="1000" class="w-full p-2.5 rounded-xl border border-slate-300 text-xs font-bold text-cmcNavy focus:outline-none focus:border-emerald-600" placeholder="Custom Amount in KES">
+              </div>
+
+              <!-- Exact M-Pesa Instructions Box -->
+              <div class="p-4 rounded-2xl bg-slate-900 text-white text-xs space-y-2">
+                <div class="flex justify-between items-center text-slate-400 border-b border-slate-800 pb-2">
+                  <span class="font-bold text-amber-400">Generated M-Pesa Prompt Details:</span>
+                  <span class="text-[11px] font-mono">Paybill: 247247</span>
+                </div>
+                <div id="mpesaPreviewPrompt" class="text-slate-200 font-mono leading-relaxed"></div>
+              </div>
+
+              <!-- 1-Click Copy and Simulated SMS -->
+              <div class="flex flex-col sm:flex-row items-center gap-3">
+                <button id="copyMpesaPromptBtn" class="copy-btn w-full sm:w-auto py-2.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition flex items-center justify-center gap-2 shadow-md">
+                  <i class="fas fa-copy"></i> Copy M-Pesa Instructions
+                </button>
+                <span class="text-[11px] text-slate-500 text-center sm:text-left">
+                  Paste directly into your Safaricom M-Pesa SIM toolkit or app.
+                </span>
+              </div>
+
+              <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-200 text-[11px] text-emerald-900 leading-normal">
+                <strong class="block mb-0.5"><i class="fas fa-sms mr-1"></i> Simulated Confirmation SMS:</strong>
+                <span id="mpesaPreviewSms"></span>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE COMMUNITY PRAYER WALL -->
+  <section class="py-16 sm:py-24 bg-white" id="prayer-wall">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-100 text-amber-900 border border-amber-300" data-i18n="prayerWallBadge">
+          The Power of Intercession
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-cmcNavy font-heading" data-i18n="prayerWallTitle">
+          Community Prayer Wall
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base" data-i18n="prayerWallDesc">
+          Join hands in prayer with brethren across all branches. Submit your requests confidentially.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Prayer Request 1 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold text-[10px]">Health &amp; Healing</span>
+              <span class="text-slate-400 text-[11px]">Muhuru Bay HQ</span>
+            </div>
+            <h4 class="font-bold text-sm text-cmcNavy font-heading">Divine Healing for Mama Tabitha</h4>
+            <p class="text-xs text-slate-600 leading-relaxed italic">
+              "Please join us in prayer for complete healing and restoration for Mama Tabitha. We believe in God's mercy."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-200 flex items-center justify-between">
+            <button class="pray-count-btn px-3 py-1.5 rounded-xl border border-slate-300 hover:border-amber-500 text-xs font-bold text-slate-700 transition flex items-center gap-1.5">
+              <span>🙏 I Prayed</span>
+              <span class="pray-count-num bg-slate-200 px-1.5 py-0.5 rounded text-[10px]">54</span>
+            </button>
+            <span class="text-[11px] text-slate-400">Answered by faith</span>
+          </div>
+        </div>
+
+        <!-- Prayer Request 2 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 font-bold text-[10px]">Youth &amp; Exams</span>
+              <span class="text-slate-400 text-[11px]">Winjo Branch</span>
+            </div>
+            <h4 class="font-bold text-sm text-cmcNavy font-heading">Wisdom for High School Candidates</h4>
+            <p class="text-xs text-slate-600 leading-relaxed italic">
+              "Lifting up all students and youth in Winjo taking national exams. May the Holy Spirit grant them sharp minds and peace."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-200 flex items-center justify-between">
+            <button class="pray-count-btn px-3 py-1.5 rounded-xl border border-slate-300 hover:border-amber-500 text-xs font-bold text-slate-700 transition flex items-center gap-1.5">
+              <span>🙏 I Prayed</span>
+              <span class="pray-count-num bg-slate-200 px-1.5 py-0.5 rounded text-[10px]">71</span>
+            </button>
+            <span class="text-[11px] text-slate-400">Answered by faith</span>
+          </div>
+        </div>
+
+        <!-- Prayer Request 3 -->
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold text-[10px]">Family &amp; Peace</span>
+              <span class="text-slate-400 text-[11px]">Kikongo Branch</span>
+            </div>
+            <h4 class="font-bold text-sm text-cmcNavy font-heading">Reconciliation in Our Family</h4>
+            <p class="text-xs text-slate-600 leading-relaxed italic">
+              "Believing God for unity, love, and salvation for my brothers and household in Kikongo. May God’s tender mercy prevail."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-200 flex items-center justify-between">
+            <button class="pray-count-btn px-3 py-1.5 rounded-xl border border-slate-300 hover:border-amber-500 text-xs font-bold text-slate-700 transition flex items-center gap-1.5">
+              <span>🙏 I Prayed</span>
+              <span class="pray-count-num bg-slate-200 px-1.5 py-0.5 rounded text-[10px]">42</span>
+            </button>
+            <span class="text-[11px] text-slate-400">Answered by faith</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-10 text-center">
+        <button class="open-prayer-modal btn-primary text-xs sm:text-sm">
+          <i class="fas fa-pen-alt"></i> Submit Your Own Prayer Need
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PLAN YOUR VISIT MODAL -->
+  <div id="planVisitModal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-slate-200">
+      <button id="closePlanVisitModal" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-lg">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="text-center space-y-2 mb-6">
+        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mx-auto text-xl font-bold">
+          <i class="fas fa-calendar-check"></i>
+        </div>
+        <h3 class="text-2xl font-black font-heading text-cmcNavy">Plan Your Sunday Visit</h3>
+        <p class="text-xs text-slate-500">
+          Let our hospitality team prepare a warm VIP reception for you and your family!
+        </p>
+      </div>
+
+      <form id="planVisitForm" class="space-y-3.5 text-xs sm:text-sm">
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Your Full Name *</label>
+          <input type="text" name="guestName" required placeholder="e.g., Peter Otieno" class="w-full p-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-bold text-slate-700 mb-1">Phone (WhatsApp) *</label>
+            <input type="tel" name="guestPhone" required placeholder="0700 000 000" class="w-full p-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block font-bold text-slate-700 mb-1">Which Branch?</label>
+            <select name="targetBranch" class="w-full p-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-amber-500">
+              <option value="Muhuru Bay Kastam (HQ)">Muhuru Bay – Kastam (Bishop Ken Oguda Rugara)</option>
+              <option value="Winjo Branch">Winjo Branch (Pastor Daniel Ochiel)</option>
+              <option value="Kikongo Branch">Kikongo Branch (Pastor David Odoyo)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Coming with family or children?</label>
+          <select name="hasKids" class="w-full p-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-amber-500">
+            <option value="Yes - with children for Sunday School">Yes - I have children for Sunday School</option>
+            <option value="Yes - with teenagers / youth">Yes - with teenagers / youth</option>
+            <option value="Just myself / adults">Just myself / adults</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-primary w-full justify-center text-xs sm:text-sm font-bold shadow-md !py-3">
+          <i class="fas fa-check-circle mr-1.5"></i> Confirm My Sunday Visit
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PRAYER REQUEST MODAL -->
+  <div id="prayerModal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-amber-300">
+      
+      <button id="closePrayerModal" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-lg">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="text-center space-y-2 mb-6">
+        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mx-auto text-xl">
+          <i class="fas fa-pray"></i>
+        </div>
+        <h3 class="text-2xl font-black font-heading text-cmcNavy">Send Your Prayer Request</h3>
+        <p class="text-xs text-slate-500">
+          Bishop Ken Oguda Rugara, our resident pastors, and intercessors will pray over your request with confidentiality.
+        </p>
+      </div>
+
+      <form id="prayerRequestForm" class="space-y-3.5 text-xs sm:text-sm">
+        <div>
+          <label class="block text-slate-700 font-bold mb-1">Your Full Name</label>
+          <input type="text" name="fullName" required placeholder="e.g., Sister Grace Awiti" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-slate-700 font-bold mb-1">Phone Number</label>
+            <input type="tel" name="phone" placeholder="0700 000 000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-slate-700 font-bold mb-1">Select Branch</label>
+            <select name="branch" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500 bg-white">
+              <option value="Muhuru Bay Kastam (Main Church)">Muhuru Bay – Kastam (Bishop Ken Oguda Rugara)</option>
+              <option value="Winjo Branch">Winjo Branch (Pastor Daniel Ochiel)</option>
+              <option value="Kikongo Branch">Kikongo Branch (Pastor David Odoyo)</option>
+              <option value="Online / Diaspora">Online / Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-slate-700 font-bold mb-1">Prayer Need / Intention</label>
+          <textarea name="prayerNeed" rows="4" required placeholder="Share what you would like the church to pray for (Healing, Family, Deliverance, Job, Peace)..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-xl btn-primary justify-center text-xs sm:text-sm font-bold shadow-md">
+          <i class="fas fa-paper-plane mr-1.5"></i> Submit Prayer Request
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toastNotification"></div>
+
+  <!-- FOOTER -->
+  <footer class="bg-cmcDark text-slate-300 pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Church Info -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-cmcNavy border border-amber-500/40 text-amber-400 flex items-center justify-center text-xl">
+              <i class="fas fa-cross"></i>
+            </div>
+            <span class="font-heading font-black text-lg text-white">
+              CHRIST MERCIFUL CHURCH
+            </span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Presided by <strong>Bishop Ken Oguda Rugara</strong> at <strong>Muhuru Bay – Kastam (HQ)</strong> in <strong>Migori County, Kenya</strong>, extending the unconditional love and mercy of Jesus Christ through our branches in <strong>Winjo (Pastor Daniel Ochiel)</strong> and <strong>Kikongo (Pastor David Odoyo)</strong>.
+          </p>
+          
+          <div class="text-xs text-amber-400 font-serif-quote italic">
+            "Blessed are the merciful, for they shall obtain mercy." — Matthew 5:7
+          </div>
+
+          <div class="flex items-center gap-3 pt-2">
+            <a href="#" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-amber-400 flex items-center justify-center text-sm transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-amber-400 flex items-center justify-center text-sm transition"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-amber-400 flex items-center justify-center text-sm transition"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Three Branches Breakdown -->
+        <div class="lg:col-span-4 space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider text-amber-400">
+            Our Church Locations &amp; Pastors
+          </h4>
+          
+          <div class="space-y-3 text-xs">
+            <div class="p-3 rounded-2xl bg-slate-800/60 border border-slate-700/60">
+              <div class="font-bold text-white flex items-center gap-1.5">
+                <i class="fas fa-crown text-amber-400 text-[10px]"></i> Main Church (HQ):
+              </div>
+              <p class="text-amber-300 font-bold mt-0.5">Bishop Ken Oguda Rugara</p>
+              <p class="text-slate-400 text-[11px]">Muhuru Bay – Kastam, Migori County</p>
+              <p class="text-slate-500 text-[10px]">Sunday: 8:30 AM - 1:00 PM • Home Prayer: 1pm - 5pm</p>
+            </div>
+
+            <div class="p-3 rounded-2xl bg-slate-800/60 border border-slate-700/60">
+              <div class="font-bold text-white flex items-center gap-1.5">
+                <i class="fas fa-church text-blue-400 text-[10px]"></i> Winjo Branch:
+              </div>
+              <p class="text-blue-300 font-bold mt-0.5">Pastor Daniel Ochiel</p>
+              <p class="text-slate-400 text-[11px]">Winjo Environs, Migori County</p>
+              <p class="text-slate-500 text-[10px]">Sunday: 9:00 AM - 12:30 PM • Home Prayer: 1pm - 5pm</p>
+            </div>
+
+            <div class="p-3 rounded-2xl bg-slate-800/60 border border-slate-700/60">
+              <div class="font-bold text-white flex items-center gap-1.5">
+                <i class="fas fa-church text-amber-400 text-[10px]"></i> Kikongo Branch:
+              </div>
+              <p class="text-amber-300 font-bold mt-0.5">Pastor David Odoyo</p>
+              <p class="text-slate-400 text-[11px]">Kikongo Community, Migori County</p>
+              <p class="text-slate-500 text-[10px]">Sunday: 9:00 AM - 1:00 PM • Home Prayer: 1pm - 5pm</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider text-amber-400">
+            Quick Links
+          </h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">About CMC</a></li>
+            <li><a href="branches.html" class="hover:text-white transition">Branch Directory</a></li>
+            <li><a href="#announcements" class="hover:text-white text-amber-400 transition">Announcements</a></li>
+            <li><a href="#gallery" class="hover:text-white transition">Photo Gallery</a></li>
+            <li><a href="sermons.html" class="hover:text-white transition">Sermons &amp; Audio</a></li>
+            <li><a href="giving.html" class="hover:text-white transition">M-Pesa Giving</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Devotion -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider text-amber-400">
+            Weekly Devotion
+          </h4>
+          <p class="text-xs text-slate-400">Receive encouraging scripture notes from Bishop Ken Oguda Rugara.</p>
+          <form class="newsletter-form space-y-2">
+            <input type="email" placeholder="Your email or phone" required class="w-full text-xs px-3 py-2 rounded-xl bg-slate-800 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-amber-400">
+            <button type="submit" class="w-full text-xs py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold transition">
+              Subscribe
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center sm:text-left">
+        <p>&copy; <span id="currentYear">2026</span> Christ Merciful Church (CMC). All Rights Reserved.</p>
+        <p>Bishop Ken Oguda Rugara • Pastor Daniel Ochiel • Pastor David Odoyo | Migori County, Kenya</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Supabase Cloud Backend & Database -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <!-- Scripts: Translations and Interactive Logic -->
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

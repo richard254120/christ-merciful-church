@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Christ Merciful Church - Migori County</title>
+  <meta name="description" content="Learn about Christ Merciful Church (CMC). Founded on mercy and grace in Muhuru Bay - Kastam, with vibrant sub-branches in Winjo and Kikongo.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cmcNavy: '#0b192c',
+            cmcBlue: '#1e3e62',
+            cmcGold: '#d4af37',
+            cmcDark: '#07101c'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- TOP BAR -->
+  <div class="bg-cmcDark text-slate-300 text-xs py-2 px-4 sm:px-8 border-b border-amber-500/20">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-amber-400 font-semibold"><i class="fas fa-church"></i> Main Church:</span>
+        <span>Migori County, Muhuru Bay – Kastam | Branches: Winjo &amp; Kikongo</span>
+      </div>
+      <a href="tel:+254700000000" class="hover:text-amber-400 hidden sm:inline"><i class="fas fa-phone mr-1"></i> +254 700 000 000</a>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-cmcNavy text-amber-400 flex items-center justify-center text-xl shadow">
+          <i class="fas fa-cross"></i>
+        </div>
+        <div>
+          <span class="block font-heading text-lg font-bold text-cmcNavy leading-tight">CHRIST MERCIFUL CHURCH</span>
+          <span class="text-[10px] font-semibold uppercase tracking-widest text-amber-700">About Our Ministry</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center space-x-7 font-medium text-sm text-slate-700">
+        <a href="index.html" class="nav-link hover:text-cmcNavy">Home</a>
+        <a href="about.html" class="nav-link active text-amber-700 font-semibold">About Us</a>
+        <a href="branches.html" class="nav-link hover:text-cmcNavy">Our Branches</a>
+        <a href="sermons.html" class="nav-link hover:text-cmcNavy">Sermons &amp; Media</a>
+        <a href="giving.html" class="nav-link hover:text-cmcNavy text-emerald-700 font-semibold">Giving (M-Pesa)</a>
+        <a href="contact.html" class="nav-link hover:text-cmcNavy">Contact</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <button class="open-plan-visit text-xs font-bold px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 transition">
+          <i class="fas fa-calendar-check text-amber-600 mr-1"></i> Plan a Visit
+        </button>
+        <button class="open-prayer-modal text-xs font-bold px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 transition">
+          <i class="fas fa-pray mr-1"></i> Prayer Request
+        </button>
+      </div>
+
+      <button id="mobileMenuToggle" class="lg:hidden p-2 text-slate-700">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div id="mobileNavDrawer" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm">
+    <div class="fixed right-0 top-0 bottom-0 w-4/5 max-w-sm bg-white p-6 shadow-2xl flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b">
+          <div class="font-heading font-bold text-cmcNavy">CHRIST MERCIFUL CHURCH</div>
+          <button id="closeMobileNav" class="text-slate-500 text-xl"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="mt-6 flex flex-col space-y-3 font-medium text-sm">
+          <a href="index.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Home</a>
+          <a href="about.html" class="px-3 py-2 rounded-lg bg-amber-50 text-amber-800 font-bold">About Us</a>
+          <a href="branches.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Our Branches</a>
+          <a href="sermons.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Sermons &amp; Media</a>
+          <a href="giving.html" class="px-3 py-2 rounded-lg hover:bg-emerald-50 text-emerald-800 font-bold">Giving (M-Pesa)</a>
+          <a href="contact.html" class="px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-700">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-r from-cmcDark via-cmcNavy to-cmcBlue text-white py-16 sm:py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <span class="inline-block px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-amber-400/20 text-amber-300 border border-amber-400/30">
+        Our Identity &amp; Calling
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold font-heading text-white">About Christ Merciful Church</h1>
+      <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
+        A Christ-centered movement preaching redemption, practicing compassion, and planting vibrant altars across Migori County and the Lake Victoria borderlands.
+      </p>
+    </div>
+  </section>
+
+  <!-- VISION, MISSION, VALUES -->
+  <section class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Vision -->
+        <div class="p-8 rounded-2xl bg-amber-50/60 border border-amber-200/80 shadow-sm space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-xl shadow">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-cmcNavy">Our Vision</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            To be a radiant, Spirit-filled church where lost souls encounter the tender mercy of Jesus Christ, lives are radically restored, and empowered disciples impact society for the Kingdom of God.
+          </p>
+        </div>
+
+        <!-- Mission -->
+        <div class="p-8 rounded-2xl bg-blue-50/60 border border-blue-200/80 shadow-sm space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-cmcBlue text-amber-400 flex items-center justify-center text-xl shadow">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-cmcNavy">Our Mission</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            To preach the uncompromised Word of God, nurture believers into mature followers of Christ, foster genuine Christian community, and reach out with compassion to Muhuru Bay, Winjo, Kikongo, and beyond.
+          </p>
+        </div>
+
+        <!-- Core Values -->
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-slate-800 text-white flex items-center justify-center text-xl shadow">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h3 class="text-xl font-bold font-heading text-cmcNavy">Our Core Values</h3>
+          <ul class="text-xs sm:text-sm text-slate-600 space-y-1.5">
+            <li><i class="fas fa-check text-amber-600 mr-1.5"></i> <strong>Mercy &amp; Grace:</strong> Unconditional love for all.</li>
+            <li><i class="fas fa-check text-amber-600 mr-1.5"></i> <strong>Biblical Truth:</strong> Anchored on God's Holy Word.</li>
+            <li><i class="fas fa-check text-amber-600 mr-1.5"></i> <strong>Fervent Prayer:</strong> Cultivating a culture of intercession.</li>
+            <li><i class="fas fa-check text-amber-600 mr-1.5"></i> <strong>Integrity &amp; Unity:</strong> Walking in holiness &amp; love.</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OUR STORY & EXPANSION TO WINJO & KIKONGO -->
+  <section class="py-16 sm:py-20 bg-slate-100 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 space-y-5">
+          <span class="text-xs font-bold text-amber-700 uppercase tracking-widest">A Journey of Faith</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-cmcNavy leading-tight">
+            How the Lord Established Christ Merciful Church
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            The foundation of Christ Merciful Church was laid with a deep burden for the souls in <strong>Muhuru Bay</strong>—a vibrant hub situated on the shores of Lake Victoria along the Kenya-Tanzania border belt in <strong>Migori County</strong>. A dedicated band of believers began meeting for prayer, seeking God's mercy over the families, fishing folk, and youth of the area.
+          </p>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            God answered with revival, healings, and life transformation. The headquarters was established at <strong>Muhuru Bay – Kastam</strong>, serving as our mother altar and central base for teaching, discipleship, and apostolic oversight.
+          </p>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            As families traveled from outlying towns and villages, the Holy Spirit prompted the expansion of the ministry. Through prayer and community evangelism, the Lord opened doors for the planting of <strong>Christ Merciful Church Winjo Branch</strong> and <strong>Christ Merciful Church Kikongo Branch</strong>. Today, these three altars stand united under one divine calling: to proclaim that <em>the mercies of God never fail</em>.
+          </p>
+          <div class="pt-2">
+            <a href="branches.html" class="btn-primary text-xs">
+              <i class="fas fa-church"></i> Explore All Three Branches
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div class="rounded-2xl overflow-hidden shadow-md">
+            <img src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=600&auto=format&fit=crop" alt="CMC Prayer Fellowship" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-md mt-6">
+            <img src="https://images.unsplash.com/photo-1510590337019-5ef8d3d32116?q=80&w=600&auto=format&fit=crop" alt="CMC Community Worship" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATEMENT OF FAITH -->
+  <section class="py-16 sm:py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      
+      <div class="text-center space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full">
+          Foundational Truths
+        </span>
+        <h2 class="text-3xl font-extrabold font-heading text-cmcNavy">What We Believe</h2>
+        <p class="text-xs sm:text-sm text-slate-500">Our doctrinal pillars grounded solely on the Holy Scriptures.</p>
+      </div>
+
+      <div class="space-y-4">
+        
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-cmcNavy flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-bold">1</span>
+            The Authority of the Holy Scriptures
+          </h4>
+          <p class="text-xs text-slate-600 mt-2 pl-8">
+            We believe that the Bible (both Old and New Testaments) is the inspired, infallible, and authoritative Word of God, serving as the supreme rule of faith, doctrine, and conduct.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-cmcNavy flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-bold">2</span>
+            The One True Triune God
+          </h4>
+          <p class="text-xs text-slate-600 mt-2 pl-8">
+            We believe in one God, eternally existent in three co-equal persons: the Father, the Son (Jesus Christ), and the Holy Spirit.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-cmcNavy flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-bold">3</span>
+            Salvation by Grace through Faith
+          </h4>
+          <p class="text-xs text-slate-600 mt-2 pl-8">
+            We believe that salvation is a gift of God's abundant mercy, received through repentance and faith in Jesus Christ, whose atoning death and resurrection provide cleansing from all sin.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-cmcNavy flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-bold">4</span>
+            The Baptism &amp; Gifts of the Holy Spirit
+          </h4>
+          <p class="text-xs text-slate-600 mt-2 pl-8">
+            We believe in the baptism of the Holy Spirit with evidence of power for holy living, worship, and the supernatural operation of spiritual gifts in the church today.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+          <h4 class="font-bold text-sm text-cmcNavy flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-bold">5</span>
+            The Great Commission &amp; Unity of the Church
+          </h4>
+          <p class="text-xs text-slate-600 mt-2 pl-8">
+            We believe every believer is called to make disciples, care for the poor and afflicted, and eagerly anticipate the glorious return of our Lord Jesus Christ.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMMUNITY IMPACT IN MIGORI COUNTY -->
+  <section class="py-16 sm:py-20 bg-slate-900 text-white" id="community">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-500/20 px-3 py-1 rounded-full border border-amber-500/30">
+          Compassion in Action
+        </span>
+        <h2 class="text-3xl font-extrabold font-heading text-white">Our Community Footprint in Migori County</h2>
+        <p class="text-slate-300 text-xs sm:text-sm">
+          True mercy is shown through hands-on service to our neighbors in Muhuru Bay, Winjo, and Kikongo.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm">
+        
+        <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 space-y-3">
+          <div class="text-amber-400 text-2xl"><i class="fas fa-hand-holding-medical"></i></div>
+          <h4 class="font-bold text-base text-white font-heading">Healthcare &amp; Hospital Visitations</h4>
+          <p class="text-slate-300 leading-relaxed">
+            Visiting local health centers in Muhuru Bay and surrounding facilities with prayer, essential toiletries, and pastoral comfort for patients and families.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 space-y-3">
+          <div class="text-amber-400 text-2xl"><i class="fas fa-graduation-cap"></i></div>
+          <h4 class="font-bold text-base text-white font-heading">Education &amp; School Mentorship</h4>
+          <p class="text-slate-300 leading-relaxed">
+            Supporting needy children in Winjo, Kikongo, and Kastam with exercise books, uniform stipends, and inspiring motivational sessions in primary and secondary schools.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 space-y-3">
+          <div class="text-amber-400 text-2xl"><i class="fas fa-seedling"></i></div>
+          <h4 class="font-bold text-base text-white font-heading">Widows &amp; Orphans Welfare</h4>
+          <p class="text-slate-300 leading-relaxed">
+            Maintaining an active church mercy basket to support elderly widows, single mothers, and orphans with food packages and emergency aid.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-cmcDark text-slate-400 py-12 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <div class="flex items-center justify-center gap-2 text-white font-heading font-bold text-base">
+        <i class="fas fa-cross text-amber-400"></i> CHRIST MERCIFUL CHURCH
+      </div>
+      <p>Headquarters: Muhuru Bay – Kastam • Sub-Branches: Winjo &amp; Kikongo | Migori County, Kenya</p>
+      <div class="flex justify-center gap-6 pt-2">
+        <a href="index.html" class="hover:text-white">Home</a>
+        <a href="about.html" class="hover:text-white text-amber-400">About Us</a>
+        <a href="branches.html" class="hover:text-white">Branches</a>
+        <a href="sermons.html" class="hover:text-white">Sermons</a>
+        <a href="giving.html" class="hover:text-white">Giving</a>
+        <a href="contact.html" class="hover:text-white">Contact</a>
+      </div>
+      <p class="text-slate-500 pt-4">&copy; 2026 Christ Merciful Church. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- PLAN YOUR VISIT MODAL -->
+  <div id="planVisitModal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-slate-200">
+      <button id="closePlanVisitModal" class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-lg">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="text-center space-y-2 mb-6">
+        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mx-auto text-xl font-bold">
+          <i class="fas fa-calendar-check"></i>
+        </div>
+        <h3 class="text-2xl font-black font-heading text-cmcNavy">Plan Your Sunday Visit</h3>
+        <p class="text-xs text-slate-500">
+          Let our hospitality team prepare a warm VIP reception for you and your family!
+        </p>
+      </div>
+
+      <form id="planVisitForm" class="space-y-3.5 text-xs sm:text-sm">
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">Your Full Name *</label>
+          <input type="text" name="guestName" required placeholder="e.g., Peter Otieno" class="w-full p-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-bold text-slate-700 mb-1">Phone (WhatsApp) *</label>
+            <input type="tel" name="guestPhone" required placeholder="0700 000 000" class="w-full p-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block font-bold text-slate-700 mb-1">Which Branch?</label>
+            <select name="targetBranch" class="w-full p-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-amber-500">
+              <option value="Muhuru Bay Kastam (HQ)">Muhuru Bay – Kastam (Main Church HQ)</option>
+              <option value="Winjo Branch">Winjo Branch</option>
+              <option value="Kikongo Branch">Kikongo Branch</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary w-full justify-center text-xs sm:text-sm font-bold shadow-md !py-3">
+          <i class="fas fa-check-circle mr-1.5"></i> Confirm My Sunday Visit
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal and Toast -->
+  <div id="prayerModal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+      <button id="closePrayerModal" class="absolute top-4 right-4 text-slate-400"><i class="fas fa-times"></i></button>
+      <h3 class="text-xl font-bold font-heading text-cmcNavy mb-4">Submit Prayer Request</h3>
+      <form id="prayerRequestForm" class="space-y-3 text-xs">
+        <input type="text" name="fullName" placeholder="Your Name" required class="w-full p-2.5 border rounded-lg">
+        <select name="branch" class="w-full p-2.5 border rounded-lg bg-white">
+          <option>Muhuru Bay Kastam (Main Church)</option>
+          <option>Winjo Branch</option>
+          <option>Kikongo Branch</option>
+        </select>
+        <textarea name="prayerNeed" rows="4" placeholder="Your Prayer Request..." required class="w-full p-2.5 border rounded-lg"></textarea>
+        <button type="submit" class="w-full py-2.5 btn-primary justify-center text-xs font-bold">Submit Request</button>
+      </form>
+    </div>
+  </div>
+  <div id="toastNotification"></div>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
