@@ -79,3 +79,53 @@ Open **`http://localhost:8080`** in your browser.
 
 ### Option 2: Direct File Viewing
 Double-click [`index.html`](file:///home/oguda/Desktop/CMC/index.html) or open it with any web browser.
+
+---
+
+## 🗄️ Supabase Cloud Database Integration
+
+The website is wired to **Supabase** for storing real-time church data:
+1. **Prayer Requests** (`prayer_requests` table)
+2. **VIP Guest Bookings** (`visit_bookings` table)
+3. **Pastoral Contact Inquiries** (`contact_messages` table)
+4. **Devotion / Newsletter Subscribers** (`newsletter_subscribers` table)
+
+### Security Architecture
+- **Publishable Key (`sb_publishable_...`)**: Safe for frontend use in [`assets/js/supabase-config.js`](file:///home/oguda/Desktop/CMC/assets/js/supabase-config.js). Respects Row Level Security (RLS).
+- **Secret Key (`sb_secret_...`)**: Stored securely in [`.env`](file:///home/oguda/Desktop/CMC/.env) (git-ignored). Bypasses RLS and must NEVER be exposed in public frontend code.
+
+### Initializing Tables in Supabase
+1. Open your [Supabase Dashboard](https://supabase.com/dashboard).
+2. Go to the **SQL Editor** tab on the left menu.
+3. Click **New Query**.
+4. Copy the entire contents of [`supabase_schema.sql`](file:///home/oguda/Desktop/CMC/supabase_schema.sql) and paste it into the editor.
+5. Click **Run**. All tables and Row Level Security policies will be created immediately!
+
+---
+
+## 📤 Pushing Code to GitHub
+
+Your local git repository is configured with remote origin:
+`https://github.com/richard254120/christ-merciful-church`
+
+To push all your changes from your local terminal:
+```bash
+cd /home/oguda/Desktop/CMC
+git add .
+git commit -m "feat: configure Supabase credentials and database integration"
+git push -u origin main
+```
+*(Enter your GitHub username and Personal Access Token when prompted).*
+
+---
+
+## 🌐 Free 1-Click Hosting Options
+
+1. **GitHub Pages (Fastest)**:
+   - Go to your repository settings on GitHub: `Settings > Pages`.
+   - Under **Build and deployment > Source**, select `Deploy from a branch`.
+   - Under Branch, select `main` and folder `/ (root)`, then click **Save**.
+   - Your website will be live in 1 minute at `https://richard254120.github.io/christ-merciful-church/`!
+
+2. **Vercel or Netlify**:
+   - Simply connect your GitHub repository `richard254120/christ-merciful-church` to Vercel or Netlify for free, high-speed CDN hosting with custom domains (e.g. `christmercifulchurch.org`).

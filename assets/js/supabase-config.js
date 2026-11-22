@@ -7,18 +7,29 @@
  * 4. Weekly Devotion Newsletter Subscriptions
  */
 
-// Replace these two values with your actual keys from your Supabase Dashboard
-// (Project Settings > API > Project URL & anon/public key)
-const SUPABASE_URL = "https://YOUR_PROJECT_ID.supabase.co";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_PUBLIC_KEY";
+// Supabase Project Credentials for Christ Merciful Church (CMC)
+// Project URL (from your Supabase Project Settings > API)
+const SUPABASE_URL = "https://ck6fY3OLBjZmfaUisI5HvA.supabase.co";
+
+// Supabase Public / Publishable Key (safe to use in frontend client; respects Row Level Security)
+const SUPABASE_ANON_KEY = "sb_publishable_ck6fY3OLBjZmfaUisI5HvA_XD5flL3d";
+
+// NOTE ON SECURITY:
+// The Secret Key ("sb_secret_...") must NEVER be placed in this frontend client file!
+// It has full administrative privileges that bypass Row Level Security.
+// It is securely stored in your local .env file (which is git-ignored).
 
 let supabaseClient = null;
 
 function getSupabase() {
   if (supabaseClient) return supabaseClient;
-  if (window.supabase && SUPABASE_URL && !SUPABASE_URL.includes("YOUR_PROJECT_ID")) {
-    supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-    return supabaseClient;
+  if (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) {
+    try {
+      supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      return supabaseClient;
+    } catch (err) {
+      console.warn("Supabase initialization warning:", err);
+    }
   }
   return null;
 }
