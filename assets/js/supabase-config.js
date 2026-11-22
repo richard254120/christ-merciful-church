@@ -8,8 +8,8 @@
  */
 
 // Supabase Project Credentials for Christ Merciful Church (CMC)
-// Project URL (from your Supabase Project Settings > API)
-const SUPABASE_URL = "https://ck6fY3OLBjZmfaUisI5HvA.supabase.co";
+// Project Base URL (from Supabase Dashboard)
+const SUPABASE_URL = "https://slpfxtvjqchukbsqstgi.supabase.co";
 
 // Supabase Public / Publishable Key (safe to use in frontend client; respects Row Level Security)
 const SUPABASE_ANON_KEY = "sb_publishable_ck6fY3OLBjZmfaUisI5HvA_XD5flL3d";
@@ -25,7 +25,9 @@ function getSupabase() {
   if (supabaseClient) return supabaseClient;
   if (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) {
     try {
-      supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      // Auto-clean base URL in case /rest/v1/ or trailing slash is attached
+      const baseUrl = SUPABASE_URL.replace(/\/rest\/v1\/?$/, '').replace(/\/+$/, '');
+      supabaseClient = window.supabase.createClient(baseUrl, SUPABASE_ANON_KEY);
       return supabaseClient;
     } catch (err) {
       console.warn("Supabase initialization warning:", err);
