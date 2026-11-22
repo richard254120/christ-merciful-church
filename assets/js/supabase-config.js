@@ -123,3 +123,4 @@ async function dbSaveNewsletter(contactValue) {
     return { success: false, error: err.message };
   }
 }
+

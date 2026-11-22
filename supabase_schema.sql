@@ -87,3 +87,4 @@ ON public.newsletter_subscribers FOR INSERT WITH CHECK (true);
 -- Allow public to read announcements
 CREATE POLICY "Allow public select on church_announcements" 
 ON public.church_announcements FOR SELECT USING (true);
+
