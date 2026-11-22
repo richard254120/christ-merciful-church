@@ -71,20 +71,28 @@ ALTER TABLE public.contact_messages ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.newsletter_subscribers ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.church_announcements ENABLE ROW LEVEL SECURITY;
 
--- Allow anonymous form inserts
+-- 1. Prayer Requests Insert Policy
+DROP POLICY IF EXISTS "Allow public insert into prayer_requests" ON public.prayer_requests;
 CREATE POLICY "Allow public insert into prayer_requests" 
 ON public.prayer_requests FOR INSERT WITH CHECK (true);
 
+-- 2. Visit Bookings Insert Policy
+DROP POLICY IF EXISTS "Allow public insert into visit_bookings" ON public.visit_bookings;
 CREATE POLICY "Allow public insert into visit_bookings" 
 ON public.visit_bookings FOR INSERT WITH CHECK (true);
 
+-- 3. Contact Messages Insert Policy
+DROP POLICY IF EXISTS "Allow public insert into contact_messages" ON public.contact_messages;
 CREATE POLICY "Allow public insert into contact_messages" 
 ON public.contact_messages FOR INSERT WITH CHECK (true);
 
+-- 4. Newsletter Subscribers Insert Policy
+DROP POLICY IF EXISTS "Allow public insert into newsletter_subscribers" ON public.newsletter_subscribers;
 CREATE POLICY "Allow public insert into newsletter_subscribers" 
 ON public.newsletter_subscribers FOR INSERT WITH CHECK (true);
 
--- Allow public to read announcements
+-- 5. Announcements Read Policy
+DROP POLICY IF EXISTS "Allow public select on church_announcements" ON public.church_announcements;
 CREATE POLICY "Allow public select on church_announcements" 
 ON public.church_announcements FOR SELECT USING (true);
 
